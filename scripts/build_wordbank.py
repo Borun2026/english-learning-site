@@ -12,6 +12,8 @@ import sys
 import zipfile
 from io import TextIOWrapper
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding='utf-8')
 except Exception:
@@ -173,7 +175,7 @@ def main():
         level_counts[str(e["level"])] += 1
 
     for letter in sorted(by_letter):
-        out = os.path.join(PUBLIC, "wordbank", letter + ".json")
+        out = safe_join(PUBLIC, "wordbank", letter + ".json")
         with open(out, "w", encoding="utf-8") as f:
             json.dump(by_letter[letter], f, ensure_ascii=False, separators=(",", ":"))
 
@@ -185,7 +187,7 @@ def main():
         ranges[str(lv)] = [start, start + c]
         start += c
     meta = {"total": len(ordered), "levelCounts": level_counts, "levelRanges": ranges}
-    with open(os.path.join(PUBLIC, "wordbank", "meta.json"), "w", encoding="utf-8") as f:
+    with open(safe_join(PUBLIC, "wordbank", "meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False)
 
     # 阶段池:S1=level0+1,S2=level2,S3=level3,S4=level4,S5=level5
@@ -216,7 +218,7 @@ def main():
             })
         stages.append({"id": sid, "name": STAGE_DESC[sid].split(" · ")[0], "desc": STAGE_DESC[sid], "units": units})
 
-    with open(os.path.join(PUBLIC, "curriculum", "index.json"), "w", encoding="utf-8") as f:
+    with open(safe_join(PUBLIC, "curriculum", "index.json"), "w", encoding="utf-8") as f:
         json.dump({"version": 1, "stages": stages}, f, ensure_ascii=False, indent=1)
 
     print("total words:", len(ordered))

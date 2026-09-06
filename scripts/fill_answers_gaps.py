@@ -4,6 +4,8 @@ import json
 import os
 import sys
 
+from pathsafe import safe_join
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 SITE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -11,7 +13,7 @@ BASE = os.path.join(SITE_ROOT, "public", "content", "zhenti")
 
 
 def load(year, fn):
-    p = os.path.join(BASE, str(year), fn + ".json")
+    p = safe_join(BASE, year, fn + ".json")
     return json.load(open(p, encoding="utf-8")), p
 
 

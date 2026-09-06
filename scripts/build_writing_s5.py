@@ -8,6 +8,8 @@
 import json
 import os
 
+from pathsafe import safe_join
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "public", "content", "writing", "s5")
 
@@ -209,7 +211,7 @@ ERRORS = [
 
 def write(name, data):
     os.makedirs(OUT, exist_ok=True)
-    p = os.path.join(OUT, name)
+    p = safe_join(OUT, name)
     with open(p, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
         f.write("\n")

@@ -1147,6 +1147,100 @@ body {
   color: #333;
 }
 
+/* ---- 音标学习(48 音标卡片) ---- */
+.phon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.phon-card {
+  border: 1px solid #e3e8f0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.phon-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.phon-symbol {
+  font-size: 22px;
+  font-weight: 700;
+  border: none;
+  background: none;
+  padding: 0;
+  color: #1d4ed8;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.phon-symbol:hover {
+  text-decoration: underline;
+}
+
+.phon-keyword {
+  display: block;
+  margin-top: 2px;
+  border: none;
+  background: none;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.phon-keyword:hover {
+  color: #1d4ed8;
+}
+
+.phon-ipa {
+  font-weight: 400;
+  color: #6b7280;
+}
+
+.phon-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.phon-ex-word {
+  border: 1px solid #dbe3ee;
+  border-radius: 8px;
+  background: #f6f8fb;
+  padding: 1px 8px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #374151;
+  font-family: inherit;
+}
+
+.phon-ex-word:hover {
+  border-color: #1d4ed8;
+  color: #1d4ed8;
+}
+
+.phon-tip {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.phon-trap {
+  margin-top: 2px;
+  font-size: 13px;
+  color: #92400e;
+}
+
 .writing-error {
   border: 1px solid #f0dcdc;
   border-left: 4px solid #e0a3a3;
@@ -1163,6 +1257,13 @@ body {
 
 .writing-error-line.ok {
   color: #1f6f43;
+}
+
+/* 常见错误:英文原文对照(中文讲解为主,英文原文小字浅色) */
+.writing-note-en {
+  margin-top: 2px;
+  font-size: 12px;
+  opacity: 0.62;
 }
 
 /* ---- CET-6 语篇做题面板(P2-7) ---- */

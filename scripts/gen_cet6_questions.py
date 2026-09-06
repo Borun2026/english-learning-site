@@ -16,6 +16,8 @@ import random
 import re
 from collections import Counter
 
+from pathsafe import safe_join
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CET_DIR = os.path.join(ROOT, "public", "content", "zhenti", "cet6")
 DICT_DIR = os.path.join(ROOT, "public", "content", "dict")
@@ -216,7 +218,7 @@ def main():
 
     stats = {"passages": 0, "questions": 0, "vocab": 0, "detail": 0, "main": 0, "fallback_detail": 0}
     for it in idx["items"]:
-        path = os.path.join(CET_DIR, it["id"] + ".json")
+        path = safe_join(CET_DIR, it["id"] + ".json")
         with open(path, encoding="utf-8") as f:
             passage = json.load(f)
         text = " ".join(passage["paragraphs"])

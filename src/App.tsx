@@ -1,5 +1,5 @@
 import { Suspense, useEffect, useRef, useState } from 'react'
-import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom'
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import WordPopup from './components/WordPopup'
 import { normalizeWord } from './components/WordText'
 import { prefetchAudioManifest, wordWavUrl } from './lib/audio'
@@ -25,6 +25,7 @@ type NavSection = 'all' | 'main' | 'library' | 'vocab' | 'ai'
 
 export default function App() {
   const navigate = useNavigate()
+  const location = useLocation()
   const [popup, setPopup] = useState<PopupState | null>(null)
   const [rate, setRate] = useState(loadData().tts.rate)
   const dv = useDataVersion()
@@ -81,6 +82,11 @@ export default function App() {
     const r = e.currentTarget.getBoundingClientRect()
     setPopup({ word: normalizeWord(w), x: r.left, y: r.bottom + 6 })
   }
+
+  // 路由跳转(如点词弹窗里的「完整词条 →」)后关闭点词弹窗,避免残留在新页面上方
+  useEffect(() => {
+    setPopup(null)
+  }, [location.key])
 
   return (
     <div className="page">
@@ -204,6 +210,9 @@ export default function App() {
               </NavLink>
               <NavLink to="/placement" className={({ isActive }) => 'tab' + (isActive ? ' on' : '')}>
                 🎯 分级测评
+              </NavLink>
+              <NavLink to="/phonetics" className={({ isActive }) => 'tab' + (isActive ? ' on' : '')}>
+                🔤 音标学习
               </NavLink>
             </>
           )}

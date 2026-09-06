@@ -9,7 +9,9 @@ import json
 import os
 import sys
 import urllib.error
-import urllib.request
+import urllib.parse
+
+from pathsafe import safe_join, safe_urlopen
 
 try:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -18,7 +20,7 @@ except Exception:
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "public", "content")
-OUT = os.path.join(CONTENT, "games", "order-sentence-ai.json")
+OUT = safe_join(CONTENT, "games", "order-sentence-ai.json")
 
 
 def usage():
@@ -63,14 +65,15 @@ def main():
                 },
             ],
         }
-        req = urllib.request.Request(
-            base + "/chat/completions",
-            data=json.dumps(prompt).encode("utf-8"),
-            headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
-            method="POST",
-        )
         try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
+            with safe_urlopen(
+                base + "/chat/completions",
+                allowed_hosts={urllib.parse.urlparse(base).hostname},
+                timeout=60,
+                data=json.dumps(prompt).encode("utf-8"),
+                headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
+                method="POST",
+            ) as resp:
                 raw = json.loads(resp.read().decode("utf-8"))
             text = raw["choices"][0]["message"]["content"]
             start, end = text.find("{"), text.rfind("}")

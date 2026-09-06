@@ -120,658 +120,752 @@
    "type": "grammar",
    "wrong": "He go",
    "right": "He goes",
-   "note": "In the present simple tense, third-person singular subjects (he, she, it, or a singular noun) require the verb to take an -s or -es ending. This is one of the most fundamental rule。"
+   "note": "In the present simple tense, third-person singular subjects (he, she, it, or a singular noun) require the verb to take an -s or -es ending. This is one of the most fundamental rule。",
+   "noteCn": "一般现在时中,主语为第三人称单数(he/she/it 或单数名词)时,动词要加 -s 或 -es,这是最基础的规则之一。"
   },
   {
    "id": "tggram03",
    "type": "grammar",
    "wrong": "Everyone are",
    "right": "Everyone is",
-   "note": "Indefinite pronouns like 'everyone', 'everybody', 'someone', 'somebody', 'anyone', 'anybody', 'no one', and 'nobody' are grammatically singular even though they refer to multiple p。"
+   "note": "Indefinite pronouns like 'everyone', 'everybody', 'someone', 'somebody', 'anyone', 'anybody', 'no one', and 'nobody' are grammatically singular even though they refer to multiple p。",
+   "noteCn": "everyone/everybody/someone/somebody/anyone/anybody/no one/nobody 等不定代词虽然可指多人,但语法上永远按单数处理,谓语动词用单数形式。"
   },
   {
    "id": "tggram04",
    "type": "grammar",
    "wrong": "Each are",
    "right": "Each is",
-   "note": "The word 'each' is singular regardless of what follows. Whether it stands alone ('each is') or is followed by 'of' + plural noun ('each of the students is'), the verb must be singu。"
+   "note": "The word 'each' is singular regardless of what follows. Whether it stands alone ('each is') or is followed by 'of' + plural noun ('each of the students is'), the verb must be singu。",
+   "noteCn": "each 无论单独用(each is),还是接 of + 复数名词(each of the students is),都按单数对待,谓语动词用单数。"
   },
   {
    "id": "tggram05",
    "type": "grammar",
    "wrong": "Someone are",
    "right": "Someone is",
-   "note": "Like other indefinite pronouns ending in -one or -body, 'someone' is grammatically singular and requires a singular verb. Even though 'someone' refers to an unspecified person amon。"
+   "note": "Like other indefinite pronouns ending in -one or -body, 'someone' is grammatically singular and requires a singular verb. Even though 'someone' refers to an unspecified person amon。",
+   "noteCn": "someone 与其他以 -one/-body 结尾的不定代词一样,语法上是单数,即使指多个人中的一个,也要用单数动词。"
   },
   {
    "id": "tggram06",
    "type": "grammar",
    "wrong": "Someone have",
    "right": "Someone has",
-   "note": "Because 'someone' is singular, it must take the singular form of the verb 'have', which is 'has'. The same applies to 'everyone has', 'nobody has', and 'anybody has'. This mistake 。"
+   "note": "Because 'someone' is singular, it must take the singular form of the verb 'have', which is 'has'. The same applies to 'everyone has', 'nobody has', and 'anybody has'. This mistake 。",
+   "noteCn": "someone 是单数,have 要用第三人称单数形式 has;everyone has、nobody has、anybody has 同理。"
   },
   {
    "id": "tggram07",
    "type": "grammar",
    "wrong": "Everybody have",
    "right": "Everybody has",
-   "note": "Common English Grammar Mistakes Handbook 6 'Everybody' is grammatically singular and takes the singular verb 'has'. The confusion arises because 'everybody' refers to all members o。"
+   "note": "Common English Grammar Mistakes Handbook 6 'Everybody' is grammatically singular and takes the singular verb 'has'. The confusion arises because 'everybody' refers to all members o。",
+   "noteCn": "everybody 虽在概念上指一个群体中的所有人,但语法上是单数,谓语动词必须用单数形式 has。"
   },
   {
    "id": "tggram08",
    "type": "grammar",
    "wrong": "None are",
    "right": "None is (or None are)",
-   "note": "Strictly speaking, 'none' is singular and should take 'is', as it derives from 'not one'. However, in modern English, 'none' can be either singular or plural depending on context. 。"
+   "note": "Strictly speaking, 'none' is singular and should take 'is', as it derives from 'not one'. However, in modern English, 'none' can be either singular or plural depending on context. 。",
+   "noteCn": "严格来说 none 源于 not one,应视为单数用 is;现代英语中也接受根据语境用复数 are,正式写作建议优先单数。"
   },
   {
    "id": "tggram09",
    "type": "grammar",
    "wrong": "A number of is",
    "right": "A number of are / The number of is",
-   "note": "These two phrases look similar but follow different rules. 'A number of' means 'several' or 'many' and takes a plural verb because the subject is conceptually plural. 'The number o。"
+   "note": "These two phrases look similar but follow different rules. 'A number of' means 'several' or 'many' and takes a plural verb because the subject is conceptually plural. 'The number o。",
+   "noteCn": "a number of 意为「许多」,主语概念上是复数,谓语用复数;the number of 意为「……的数量」,主语是 number 本身,谓语用单数。"
   },
   {
    "id": "tggram10",
    "type": "grammar",
    "wrong": "A lot of people is",
    "right": "A lot of people are",
-   "note": "'A lot of' does not change the number of the noun that follows. The verb agrees with the noun after 'of', not with 'a lot'. Since 'people' is plural, the verb must be plural. Simil。"
+   "note": "'A lot of' does not change the number of the noun that follows. The verb agrees with the noun after 'of', not with 'a lot'. Since 'people' is plural, the verb must be plural. Simil。",
+   "noteCn": "a lot of 不改变其后名词的单复数,谓语动词与 of 后面的名词保持一致;people 是复数,所以动词用 are。"
   },
   {
    "id": "tggram11",
    "type": "grammar",
    "wrong": "One of the students are",
    "right": "One of the students is",
-   "note": "The subject of the sentence is 'one', not 'students'. The phrase 'of the students' is a prepositional phrase that simply describes which group 'one' comes from. Since 'one' is sing。"
+   "note": "The subject of the sentence is 'one', not 'students'. The phrase 'of the students' is a prepositional phrase that simply describes which group 'one' comes from. Since 'one' is sing。",
+   "noteCn": "句子的主语是 one,of the students 只是介词短语,说明 one 来自哪个范围,不影响单复数,所以谓语用 is。"
   },
   {
    "id": "tggram12",
    "type": "grammar",
    "wrong": "Each of the students are",
    "right": "Each of the students is",
-   "note": "When 'each' is followed by 'of' + a plural noun, the verb still agrees with 'each', which is singular. The plural noun 'students' is part of a prepositional phrase and does not con。"
+   "note": "When 'each' is followed by 'of' + a plural noun, the verb still agrees with 'each', which is singular. The plural noun 'students' is part of a prepositional phrase and does not con。",
+   "noteCn": "each of + 复数名词时,谓语仍与 each 保持一致,用单数;students 在介词短语里,不决定动词形式。"
   },
   {
    "id": "tggram13",
    "type": "grammar",
    "wrong": "A group of people is",
    "right": "A group of people are (informal) / is (formal)",
-   "note": "Collective nouns like 'group', 'team', 'family', and 'committee' can take either singular or plural verbs depending on whether you are emphasizing the group as a single unit (singu。"
+   "note": "Collective nouns like 'group', 'team', 'family', and 'committee' can take either singular or plural verbs depending on whether you are emphasizing the group as a single unit (singu。",
+   "noteCn": "group/team/family/committee 等集体名词,强调整体时用单数动词(正式),强调成员个体时用复数动词(口语化),两种用法都存在。"
   },
   {
    "id": "tggram14",
    "type": "grammar",
    "wrong": "Everybody are",
    "right": "Everybody is",
-   "note": "Common English Grammar Mistakes Handbook 8 Although 'everybody' refers to all members of a group, it is grammatically singular and requires a singular verb. The word 'every' emphas。"
+   "note": "Common English Grammar Mistakes Handbook 8 Although 'everybody' refers to all members of a group, it is grammatically singular and requires a singular verb. The word 'every' emphas。",
+   "noteCn": "everybody 指「所有人」,但 every 强调个体,语法上是单数,谓语动词用 is。"
   },
   {
    "id": "tggram15",
    "type": "grammar",
    "wrong": "Nobody are",
    "right": "Nobody is",
-   "note": "'Nobody' is an indefinite pronoun that is grammatically singular, even though it refers to the absence of all people. It always takes a singular verb. The same applies to 'no one',。"
+   "note": "'Nobody' is an indefinite pronoun that is grammatically singular, even though it refers to the absence of all people. It always takes a singular verb. The same applies to 'no one',。",
+   "noteCn": "nobody 是不定代词,虽表示「没有人」,语法上仍按单数处理,谓语动词用 is;no one 同理。"
   },
   {
    "id": "tggram16",
    "type": "grammar",
    "wrong": "Everyone have",
    "right": "Everyone has",
-   "note": "Because 'everyone' is singular, the auxiliary verb 'have' must be in its singular form 'has'. This error is common because speakers confuse the conceptual plurality of 'everyone' (。"
+   "note": "Because 'everyone' is singular, the auxiliary verb 'have' must be in its singular form 'has'. This error is common because speakers confuse the conceptual plurality of 'everyone' (。",
+   "noteCn": "everyone 是单数,助动词 have 要用第三人称单数形式 has;这一错误常源于把「所有人」的概念复数误用到语法上。"
   },
   {
    "id": "tggram17",
    "type": "grammar",
    "wrong": "Each of or Every of",
    "right": "Each of (Every is not used with 'of')",
-   "note": "'Each of' is correct English, but 'every of' is not a valid construction. If you want to use 'every' before a plural noun with 'of', use 'every one of' instead. The two structures 。"
+   "note": "'Each of' is correct English, but 'every of' is not a valid construction. If you want to use 'every' before a plural noun with 'of', use 'every one of' instead. The two structures 。",
+   "noteCn": "each of 是正确结构,但 every 不能直接与 of 连用;要在 of 前用 every,应说 every one of。"
   },
   {
    "id": "tggram18",
    "type": "grammar",
    "wrong": "Either of are / Neither of are",
    "right": "Either of is / Neither of is",
-   "note": "Both 'either' and 'neither' are grammatically singular when used as pronouns, even when followed by 'of' + plural noun. They take singular verbs in formal English: 'Either of the o。"
+   "note": "Both 'either' and 'neither' are grammatically singular when used as pronouns, even when followed by 'of' + plural noun. They take singular verbs in formal English: 'Either of the o。",
+   "noteCn": "either 和 neither 作代词时语法上是单数,即使接 of + 复数名词,正式英语中谓语也用单数:Either of the options is…"
   },
   {
    "id": "tggram19",
    "type": "grammar",
    "wrong": "I am agree",
    "right": "I agree",
-   "note": "'Agree' is itself a verb, so adding 'am' before it is grammatically incorrect. Many learners make this mistake because in some languages the equivalent of 'agree' is an adjective t。"
+   "note": "'Agree' is itself a verb, so adding 'am' before it is grammatically incorrect. Many learners make this mistake because in some languages the equivalent of 'agree' is an adjective t。",
+   "noteCn": "agree 本身就是动词,前面不能再加 am;这一错误源于部分语言中「同意」是形容词,而英语直接说 I agree。"
   },
   {
    "id": "tggram20",
    "type": "grammar",
    "wrong": "He didn't went",
    "right": "He didn't go",
-   "note": "After the auxiliary verb 'did' (or 'didn't'), the main verb must always be in its base form, regardless of tense. 'Did' already carries the past tense meaning, so the main verb can。"
+   "note": "After the auxiliary verb 'did' (or 'didn't'), the main verb must always be in its base form, regardless of tense. 'Did' already carries the past tense meaning, so the main verb can。",
+   "noteCn": "助动词 did(didn't)之后,主要动词一律用原形;过去时含义已由 did 承担,动词不能再变过去式。"
   },
   {
    "id": "tggram21",
    "type": "grammar",
    "wrong": "Did you went",
    "right": "Did you go",
-   "note": "This is the same rule as 'He didn't went': after 'did' in questions, the main verb must be in its base form. The auxiliary 'did' already marks the past tense, so adding a past tens。"
+   "note": "This is the same rule as 'He didn't went': after 'did' in questions, the main verb must be in its base form. The auxiliary 'did' already marks the past tense, so adding a past tens。",
+   "noteCn": "与 He didn't went 同理:疑问句中 did 之后动词用原形,过去时态由 did 标记,动词不能再加过去式。"
   },
   {
    "id": "tggram22",
    "type": "grammar",
    "wrong": "I done",
    "right": "I did / I have done",
-   "note": "'Done' is the past participle of 'do' and cannot stand alone as a past tense verb. It must be used with an auxiliary verb (have/has/had): 'I have done'. For the simple past tense w。"
+   "note": "'Done' is the past participle of 'do' and cannot stand alone as a past tense verb. It must be used with an auxiliary verb (have/has/had): 'I have done'. For the simple past tense w。",
+   "noteCn": "done 是 do 的过去分词,不能单独作过去式;完成时须搭配助动词说 I have done,一般过去时则说 I did。"
   },
   {
    "id": "tggram23",
    "type": "grammar",
    "wrong": "I have saw",
    "right": "I have seen",
-   "note": "After 'have', 'has', or 'had', you must use the past participle form of the verb, not the simple past. For the irregular verb 'see', the forms are: see (base), saw (past), seen (pa。"
+   "note": "After 'have', 'has', or 'had', you must use the past participle form of the verb, not the simple past. For the irregular verb 'see', the forms are: see (base), saw (past), seen (pa。",
+   "noteCn": "have/has/had 之后必须用过去分词,不能用过去式;see 的三态为 see(原形)-saw(过去式)-seen(过去分词)。"
   },
   {
    "id": "tggram24",
    "type": "grammar",
    "wrong": "I have ate",
    "right": "I have eaten",
-   "note": "Similar to 'I have saw', this error uses the simple past (ate) instead of the past participle (eaten) after 'have'. The three forms of 'eat' are: eat (base), ate (past), eaten (pas。"
+   "note": "Similar to 'I have saw', this error uses the simple past (ate) instead of the past participle (eaten) after 'have'. The three forms of 'eat' are: eat (base), ate (past), eaten (pas。",
+   "noteCn": "与 I have saw 同类错误:have 后用了过去式 ate 而非过去分词;eat 的三态为 eat-ate-eaten。"
   },
   {
    "id": "tggram25",
    "type": "grammar",
    "wrong": "I have wrote",
    "right": "I have written",
-   "note": "The three forms of 'write' are: write (base), wrote (past), written (past participle). After 'have', 'has', or 'had', use 'written', not 'wrote'. This is a common error because the。"
+   "note": "The three forms of 'write' are: write (base), wrote (past), written (past participle). After 'have', 'has', or 'had', use 'written', not 'wrote'. This is a common error because the。",
+   "noteCn": "write 的三态为 write-wrote-written;完成时 have/has/had 后用过去分词 written,不能用 wrote。"
   },
   {
    "id": "tggram26",
    "type": "grammar",
    "wrong": "I have drank",
    "right": "I have drunk",
-   "note": "The three forms of 'drink' are: drink (base), drank (past), drunk (past participle). After 'have', 'has', or 'had', you must use 'drunk', not 'drank'. Note that 'drunk' is also use。"
+   "note": "The three forms of 'drink' are: drink (base), drank (past), drunk (past participle). After 'have', 'has', or 'had', you must use 'drunk', not 'drank'. Note that 'drunk' is also use。",
+   "noteCn": "drink 的三态为 drink-drank-drunk;完成时中必须用过去分词 drunk;注意 drunk 也可作形容词表示「醉的」。"
   },
   {
    "id": "tggram27",
    "type": "grammar",
    "wrong": "I have went",
    "right": "I have gone",
-   "note": "The three forms of 'go' are: go (base), went (past), gone (past participle). After 'have', 'has', or 'had', you must use 'gone', not 'went'. Note the distinction: 'gone' is used wh。"
+   "note": "The three forms of 'go' are: go (base), went (past), gone (past participle). After 'have', 'has', or 'had', you must use 'gone', not 'went'. Note the distinction: 'gone' is used wh。",
+   "noteCn": "go 的三态为 go-went-gone;完成时中用过去分词 gone;注意 gone 表示「去了(还没回来)」,been 表示「去过(已回来)」。"
   },
   {
    "id": "tggram28",
    "type": "grammar",
    "wrong": "He has came",
    "right": "He has come",
-   "note": "The three forms of 'come' are: come (base), came (past), come (past participle). Note that the base form and past participle are identical - both are 'come'. After 'have', 'has', o。"
+   "note": "The three forms of 'come' are: come (base), came (past), come (past participle). Note that the base form and past participle are identical - both are 'come'. After 'have', 'has', o。",
+   "noteCn": "come 的三态为 come-came-come,原形与过去分词同形;完成时 He has come 用 come,不能用 came。"
   },
   {
    "id": "tggram29",
    "type": "grammar",
    "wrong": "I seen",
    "right": "I saw / I have seen",
-   "note": "Common English Grammar Mistakes Handbook 13 'Seen' cannot be used alone as a past tense verb - it is the past participle and requires an auxiliary (have/has/had). For the simple pa。"
+   "note": "Common English Grammar Mistakes Handbook 13 'Seen' cannot be used alone as a past tense verb - it is the past participle and requires an auxiliary (have/has/had). For the simple pa。",
+   "noteCn": "seen 是过去分词,不能单独作过去式,必须搭配助动词(have/has/had);一般过去式应该说 I saw。"
   },
   {
    "id": "tggram30",
    "type": "grammar",
    "wrong": "She has went",
    "right": "She has gone",
-   "note": "This is the same error as 'I have went' but with a third-person subject. After 'has', you must use the past participle 'gone', not the simple past 'went'. The pattern is consistent。"
+   "note": "This is the same error as 'I have went' but with a third-person subject. After 'has', you must use the past participle 'gone', not the simple past 'went'. The pattern is consistent。",
+   "noteCn": "与 I have went 同类:第三人称主语下,has 之后也必须用过去分词 gone,不能用过去式 went。"
   },
   {
    "id": "tggram31",
    "type": "grammar",
    "wrong": "Should of",
    "right": "Should have",
-   "note": "This error comes from pronunciation: in fast speech, 'should have' sounds like 'should of'. However, the correct form is always 'should have', followed by a past participle: 'shoul。"
+   "note": "This error comes from pronunciation: in fast speech, 'should have' sounds like 'should of'. However, the correct form is always 'should have', followed by a past participle: 'shoul。",
+   "noteCn": "这一错误来自发音:快速口语中 should have 听起来像 should of;正确形式永远是 should have + 过去分词。"
   },
   {
    "id": "tggram32",
    "type": "grammar",
    "wrong": "Used to + be used to (confused)",
    "right": "Used to (past habit) / Be used to (accustom...",
-   "note": "These two structures look similar but have different meanings and grammar. 'Used to + base verb' describes a past habit that no longer happens: 'I used to play tennis'. 'Be used to。"
+   "note": "These two structures look similar but have different meanings and grammar. 'Used to + base verb' describes a past habit that no longer happens: 'I used to play tennis'. 'Be used to。",
+   "noteCn": "used to + 动词原形表示过去的习惯(现在已不再):I used to play tennis;be used to + 名词/动名词表示「习惯于」:I am used to getting up early。"
   },
   {
    "id": "tggram33",
    "type": "grammar",
    "wrong": "Advice vs Advise (confused)",
    "right": "Advice (noun) / Advise (verb)",
-   "note": "These two words are related but have different grammatical roles. 'Advice' (/ədˈvaɪs/, with an /s/ sound) is a noun meaning a recommendation or suggestion. 'Advise' (/ədˈvaɪz/, wit。"
+   "note": "These two words are related but have different grammatical roles. 'Advice' (/ədˈvaɪs/, with an /s/ sound) is a noun meaning a recommendation or suggestion. 'Advise' (/ədˈvaɪz/, wit。",
+   "noteCn": "advice(/ədˈvaɪs/,/s/ 音)是名词「建议」;advise(/ədˈvaɪz/,/z/ 音)是动词「建议」;词性不同,读音和拼写都不同。"
   },
   {
    "id": "tggram34",
    "type": "grammar",
    "wrong": "Do vs Make (confused)",
    "right": "Do (action/activity) / Make (creation/result)",
-   "note": "'Do' is used for actions, duties, and activities that do not produce a physical object: 'do homework', 'do business', 'do the dishes'. 'Make' is used when something is created, pro。"
+   "note": "'Do' is used for actions, duties, and activities that do not produce a physical object: 'do homework', 'do business', 'do the dishes'. 'Make' is used when something is created, pro。",
+   "noteCn": "do 用于不产生具体成品的动作、职责、活动:do homework/do business/do the dishes;make 用于创造、产出成品或结果:make a cake/make a mistake。"
   },
   {
    "id": "tggram35",
    "type": "grammar",
    "wrong": "Speak vs Talk (confused)",
    "right": "Speak (formal/one-way) / Talk (conversat...",
-   "note": "These verbs are largely interchangeable, but 'speak' tends to be more formal and one-way (a lecture, an announcement), while 'talk' is more conversational and two-way. 'Speak' is a。"
+   "note": "These verbs are largely interchangeable, but 'speak' tends to be more formal and one-way (a lecture, an announcement), while 'talk' is more conversational and two-way. 'Speak' is a。",
+   "noteCn": "speak 更正式,偏向单向表达(演讲、通知),也指说某种语言;talk 更口语化,强调双向交谈;许多场合两者可互换。"
   },
   {
    "id": "tggram36",
    "type": "grammar",
    "wrong": "Bring vs Take (confused)",
    "right": "Bring (toward speaker) / Take (away from ...",
-   "note": "'Bring' indicates movement toward the speaker or the speaker's location: 'Bring the book here'. 'Take' indicates movement away from the speaker or toward a different location: 'Tak。"
+   "note": "'Bring' indicates movement toward the speaker or the speaker's location: 'Bring the book here'. 'Take' indicates movement away from the speaker or toward a different location: 'Tak。",
+   "noteCn": "bring 表示朝说话人方向「带来」:Bring the book here;take 表示远离说话人方向「带走」:Take the book to him。"
   },
   {
    "id": "tggram37",
    "type": "grammar",
    "wrong": "Listen vs Hear (confused)",
    "right": "Listen (intentional) / Hear (involuntary)",
-   "note": "'Hear' refers to the physical ability to perceive sound - it happens automatically. 'Listen' refers to paying attention to sound - it is intentional and deliberate. You can hear wi。"
+   "note": "'Hear' refers to the physical ability to perceive sound - it happens automatically. 'Listen' refers to paying attention to sound - it is intentional and deliberate. You can hear wi。",
+   "noteCn": "hear 指听觉能力,声音自然进入耳朵,是不由自主的;listen 指有意识地注意去听;可以 hear 而没有 listen(听见了但没在听)。"
   },
   {
    "id": "tggram38",
    "type": "grammar",
    "wrong": "Say vs Tell (confused)",
    "right": "Say (no indirect object) / Tell (with indirect...",
-   "note": "'Say' is used without an indirect object (the person being addressed): 'She said hello'. 'Tell' is used with an indirect object: 'She told me hello'. The pattern is 'say something'。"
+   "note": "'Say' is used without an indirect object (the person being addressed): 'She said hello'. 'Tell' is used with an indirect object: 'She told me hello'. The pattern is 'say something'。",
+   "noteCn": "say 不带间接宾语:She said hello;tell 要带间接宾语:She told me;固定搭配是 say something (to sb) / tell sb something。"
   },
   {
    "id": "tggram39",
    "type": "grammar",
    "wrong": "Look vs See vs Watch (confused)",
    "right": "Look (intentional, brief) / See (involuntary)...",
-   "note": "'See' is the involuntary act of perceiving with your eyes - it happens naturally. 'Look' is intentional but brief - you direct your eyes at something. 'Watch' is intentional and su。"
+   "note": "'See' is the involuntary act of perceiving with your eyes - it happens naturally. 'Look' is intentional but brief - you direct your eyes at something. 'Watch' is intentional and su。",
+   "noteCn": "see 是不由自主地「看见」;look 是有意的短暂「看」,常与 at 连用;watch 是有意的持续「观看」(动态事物):watch TV/watch a game。"
   },
   {
    "id": "tggram40",
    "type": "grammar",
    "wrong": "Learn vs Study (confused)",
    "right": "Learn (acquire knowledge) / Study (effort/...",
-   "note": "'Study' refers to the activity of trying to learn - reading, reviewing, practicing. 'Learn' refers to actually acquiring knowledge or skill as a result. You can study for hours wit。"
+   "note": "'Study' refers to the activity of trying to learn - reading, reviewing, practicing. 'Learn' refers to actually acquiring knowledge or skill as a result. You can study for hours wit。",
+   "noteCn": "study 指学习的过程(读书、复习、练习);learn 指学会、掌握的结果;可能 study 了很久却没 learn 到。"
   },
   {
    "id": "tggram41",
    "type": "grammar",
    "wrong": "Borrow vs Lend (confused)",
    "right": "Borrow (take temporarily) / Lend (give te...",
-   "note": "These two verbs describe the same action from opposite perspectives. 'Borrow' means to take something temporarily with the intention of returning it: 'I borrowed a book from the li。"
+   "note": "These two verbs describe the same action from opposite perspectives. 'Borrow' means to take something temporarily with the intention of returning it: 'I borrowed a book from the li。",
+   "noteCn": "borrow 与 lend 是同一行为的两面:borrow 指「借入」:I borrowed a book from the library;lend 指「借出」:Can you lend me a book?"
   },
   {
    "id": "tggram42",
    "type": "grammar",
    "wrong": "Remember vs Remind (confused)",
    "right": "Remember (recall yourself) / Remind (caus...",
-   "note": "'Remember' means to recall something from memory by yourself: 'I remember her name'. 'Remind' means to cause someone else to remember something: 'Please remind me to call her'. The。"
+   "note": "'Remember' means to recall something from memory by yourself: 'I remember her name'. 'Remind' means to cause someone else to remember something: 'Please remind me to call her'. The。",
+   "noteCn": "remember 指自己想起、记得:I remember her name;remind 指使别人想起:Please remind me to call her;搭配是 remind sb of/to do sth。"
   },
   {
    "id": "tggram43",
    "type": "grammar",
    "wrong": "Win vs Beat (confused)",
    "right": "Win (the event/thing) / Beat (the opponent)",
-   "note": "'Win' takes as its object the event, prize, or game: 'win the match', 'win the lottery', 'win an award'. 'Beat' takes as its object the opponent you defeat: 'beat the opposing team。"
+   "note": "'Win' takes as its object the event, prize, or game: 'win the match', 'win the lottery', 'win an award'. 'Beat' takes as its object the opponent you defeat: 'beat the opposing team。",
+   "noteCn": "win 的宾语是比赛、奖品等活动或物:win the match/win the lottery;beat 的宾语是对手(人或队伍):beat the opposing team。"
   },
   {
    "id": "tggram44",
    "type": "grammar",
    "wrong": "Alot",
    "right": "A lot (two words)",
-   "note": "'A lot' is always written as two words. The single word 'alot' does not exist in standard English - it is a common spelling error. 'A lot' functions as an adverbial phrase meaning 。"
+   "note": "'A lot' is always written as two words. The single word 'alot' does not exist in standard English - it is a common spelling error. 'A lot' functions as an adverbial phrase meaning 。",
+   "noteCn": "a lot 必须分开写成两个词,标准英语中不存在 alot 这个词;a lot 作程度副词或代词短语使用。"
   },
   {
    "id": "tggram45",
    "type": "grammar",
    "wrong": "Everyday (adjective) vs Every day (adverb)",
    "right": "Everyday (ordinary) / Every day (each day)",
-   "note": "'Everyday' (one word) is an adjective meaning ordinary, common, or usual: 'everyday life', 'everyday problems'. 'Every day' (two words) is an adverbial phrase meaning 'each day' or。"
+   "note": "'Everyday' (one word) is an adjective meaning ordinary, common, or usual: 'everyday life', 'everyday problems'. 'Every day' (two words) is an adverbial phrase meaning 'each day' or。",
+   "noteCn": "everyday(合写)是形容词,意为「日常的、平常的」:everyday life;every day(分开)是状语短语,意为「每天」:I exercise every day。"
   },
   {
    "id": "tggram46",
    "type": "grammar",
    "wrong": "Sometime vs Sometimes (confused)",
    "right": "Sometime (at some time) / Sometimes (occ...",
-   "note": "'Sometime' (one word) refers to an unspecified point in time, either past or future: 'Let's meet sometime next week'. 'Sometimes' (one word, with an 's') is an adverb meaning occas。"
+   "note": "'Sometime' (one word) refers to an unspecified point in time, either past or future: 'Let's meet sometime next week'. 'Sometimes' (one word, with an 's') is an adverb meaning occas。",
+   "noteCn": "sometime(合写)指过去或将来某个不确定的时间点:Let's meet sometime next week;sometimes(带 s)是频率副词,意为「有时」。"
   },
   {
    "id": "tggram47",
    "type": "grammar",
    "wrong": "Into vs In To (confused)",
    "right": "Into (movement inward) / In to (two separ...",
-   "note": "'Into' (one word) indicates movement from outside to inside: 'She walked into the room'. 'In to' (two words) appears when 'in' is part of a phrasal verb and 'to' is a preposition o。"
+   "note": "'Into' (one word) indicates movement from outside to inside: 'She walked into the room'. 'In to' (two words) appears when 'in' is part of a phrasal verb and 'to' is a preposition o。",
+   "noteCn": "into(合写)表示「进入」的运动方向:She walked into the room;in to 分开出现于短语动词 in + to 的组合,如 come in to see me。"
   },
   {
    "id": "tggram48",
    "type": "grammar",
    "wrong": "Sensible vs Sensitive (confused)",
    "right": "Sensible (practical/reasonable) / Sensitive (...",
-   "note": "'Sensible' describes someone or something that is practical, reasonable, or showing good judgment: 'a sensible decision', 'a sensible person'. 'Sensitive' describes someone or some。"
+   "note": "'Sensible' describes someone or something that is practical, reasonable, or showing good judgment: 'a sensible decision', 'a sensible person'. 'Sensitive' describes someone or some。",
+   "noteCn": "sensible 指明智的、有判断力的:a sensible decision/a sensible person;sensitive 指敏感的、易受影响的:a sensitive topic/sensitive skin。"
   },
   {
    "id": "tggram49",
    "type": "grammar",
    "wrong": "Efficient vs Effective (confused)",
    "right": "Efficient (doing things well) / Effective (a...",
-   "note": "'Efficient' describes doing something with minimal waste of time or effort: 'an efficient process'. 'Effective' describes something that successfully achieves its intended goal: 'a。"
+   "note": "'Efficient' describes doing something with minimal waste of time or effort: 'an efficient process'. 'Effective' describes something that successfully achieves its intended goal: 'a。",
+   "noteCn": "efficient 指高效的、不浪费时间和精力的:an efficient process;effective 指有效的、能达到预期目标的:an effective solution。"
   },
   {
    "id": "tggram50",
    "type": "grammar",
    "wrong": "Very vs Too vs So (confused)",
    "right": "Very (high degree) / Too (excessive) / So ...",
-   "note": "Common English Grammar Mistakes Handbook 20 'Very' intensifies an adjective or adverb: 'very tired', 'very quickly'. 'Too' indicates excess, more than is desirable or acceptable: '。"
+   "note": "Common English Grammar Mistakes Handbook 20 'Very' intensifies an adjective or adverb: 'very tired', 'very quickly'. 'Too' indicates excess, more than is desirable or acceptable: '。",
+   "noteCn": "very 只表程度高:very tired;too 表示过度、超出理想范围,含负面意味:too tired to walk;so 表程度并引出结果:so tired that…"
   },
   {
    "id": "tggram51",
    "type": "grammar",
    "wrong": "So vs Such (confused)",
    "right": "So + adjective/adverb / Such + (a/an) + ad...",
-   "note": "'So' is used with adjectives or adverbs without nouns: 'so beautiful', 'so fast'. 'Such' is used with noun phrases: 'such a beautiful day', 'such good food'. The grammatical struct。"
+   "note": "'So' is used with adjectives or adverbs without nouns: 'so beautiful', 'so fast'. 'Such' is used with noun phrases: 'such a beautiful day', 'such good food'. The grammatical struct。",
+   "noteCn": "so 后接形容词/副词,不接名词:so beautiful/so fast;such 后接名词短语:such a beautiful day/such good food;核心区别在于后面是否为名词短语。"
   },
   {
    "id": "tggram52",
    "type": "grammar",
    "wrong": "Still vs Yet vs Already (confused)",
    "right": "Still (continuing) / Yet (expected, not hap...",
-   "note": "'Still' indicates that an action or state continues: 'She is still working'. 'Yet' is used in negatives and questions to refer to something expected: 'Have you finished yet?' 'Alre。"
+   "note": "'Still' indicates that an action or state continues: 'She is still working'. 'Yet' is used in negatives and questions to refer to something expected: 'Have you finished yet?' 'Alre。",
+   "noteCn": "still 表示动作或状态仍在持续:She is still working;yet 用于否定句和疑问句,表示预期的事尚未发生:Have you finished yet;already 表示比预期早,多用于肯定句。"
   },
   {
    "id": "tglexi53",
    "type": "lexis",
    "wrong": "Discuss about",
    "right": "Discuss (no preposition)",
-   "note": "'Discuss' is a transitive verb that takes its object directly, without 'about'. The confusion likely comes from the noun form 'discussion', which does take 'about': 'a discussion a。"
+   "note": "'Discuss' is a transitive verb that takes its object directly, without 'about'. The confusion likely comes from the noun form 'discussion', which does take 'about': 'a discussion a。",
+   "noteCn": "discuss 是及物动词,直接接宾语,不加 about;这一错误源于名词 discussion 可以接 about:a discussion about the plan。"
   },
   {
    "id": "tglexi54",
    "type": "lexis",
    "wrong": "Married with",
    "right": "Married to",
-   "note": "When describing the person someone is married to, use the preposition 'to': 'married to John', not 'married with John'. The confusion likely comes from other languages where the eq。"
+   "note": "When describing the person someone is married to, use the preposition 'to': 'married to John', not 'married with John'. The confusion likely comes from other languages where the eq。",
+   "noteCn": "表示「与某人结婚」用介词 to:married to John,不用 with;这一错误源于其他语言中相应表达用「和/与」。"
   },
   {
    "id": "tglexi55",
    "type": "lexis",
    "wrong": "Different than",
    "right": "Different from (preferred) / Different to (...",
-   "note": "The traditional and most widely accepted preposition after 'different' is 'from': 'This is different from that'. 'Different than' is common in American English but is considered le。"
+   "note": "The traditional and most widely accepted preposition after 'different' is 'from': 'This is different from that'. 'Different than' is common in American English but is considered le。",
+   "noteCn": "different 后最传统、最广泛接受的介词是 from:This is different from that;different than 常见于美式英语但不够正式。"
   },
   {
    "id": "tglexi56",
    "type": "lexis",
    "wrong": "Interested on",
    "right": "Interested in",
-   "note": "The adjective 'interested' is always followed by the preposition 'in', not 'on'. The structure is 'be interested in + noun or -ing verb': 'interested in music', 'interested in lear。"
+   "note": "The adjective 'interested' is always followed by the preposition 'in', not 'on'. The structure is 'be interested in + noun or -ing verb': 'interested in music', 'interested in lear。",
+   "noteCn": "interested 后固定搭配介词 in,结构为 be interested in + 名词/动名词:interested in music/interested in learning。"
   },
   {
    "id": "tglexi57",
    "type": "lexis",
    "wrong": "Good in",
    "right": "Good at",
-   "note": "When describing skill or ability, use 'good at' + noun or -ing verb: 'good at math', 'good at swimming'. 'Good in' is used in specific contexts like 'good in a crisis' (meaning goo。"
+   "note": "When describing skill or ability, use 'good at' + noun or -ing verb: 'good at math', 'good at swimming'. 'Good in' is used in specific contexts like 'good in a crisis' (meaning goo。",
+   "noteCn": "表示「擅长」用 be good at + 名词/动名词:good at math/good at swimming;good in 只用于特定语境(如在危机中表现好)。"
   },
   {
    "id": "tglexi58",
    "type": "lexis",
    "wrong": "In the weekend",
    "right": "On the weekend (American) / At the weeke...",
-   "note": "American English uses 'on the weekend', while British English uses 'at the weekend'. 'In the weekend' is incorrect in both varieties. The choice depends on which variety of English。"
+   "note": "American English uses 'on the weekend', while British English uses 'at the weekend'. 'In the weekend' is incorrect in both varieties. The choice depends on which variety of English。",
+   "noteCn": "美式英语用 on the weekend,英式英语用 at the weekend;in the weekend 在两种变体中都是错误的。"
   },
   {
    "id": "tglexi59",
    "type": "lexis",
    "wrong": "Arrive in vs Arrive at (confused)",
    "right": "Arrive in (countries/cities) / Arrive at (spec...",
-   "note": "Use 'arrive in' for large geographic areas like countries, states, and cities: 'arrive in London', 'arrive in France'. Use 'arrive at' for specific locations like buildings, events。"
+   "note": "Use 'arrive in' for large geographic areas like countries, states, and cities: 'arrive in London', 'arrive in France'. Use 'arrive at' for specific locations like buildings, events。",
+   "noteCn": "arrive in 用于大范围地点(国家、城市):arrive in London/arrive in France;arrive at 用于具体地点(建筑物、场所):arrive at the station。"
   },
   {
    "id": "tglexi60",
    "type": "lexis",
    "wrong": "Afraid from",
    "right": "Afraid of",
-   "note": "The adjective 'afraid' is always followed by the preposition 'of', not 'from'. The structure is 'be afraid of + noun or -ing verb': 'afraid of spiders', 'afraid of flying'. This is。"
+   "note": "The adjective 'afraid' is always followed by the preposition 'of', not 'from'. The structure is 'be afraid of + noun or -ing verb': 'afraid of spiders', 'afraid of flying'. This is。",
+   "noteCn": "afraid 后固定用介词 of,结构为 be afraid of + 名词/动名词:afraid of spiders/afraid of flying。"
   },
   {
    "id": "tglexi61",
    "type": "lexis",
    "wrong": "Proud for",
    "right": "Proud of",
-   "note": "The adjective 'proud' is always followed by the preposition 'of', not 'for'. The structure is 'be proud of + noun or -ing verb': 'proud of her achievements', 'proud of being part o。"
+   "note": "The adjective 'proud' is always followed by the preposition 'of', not 'for'. The structure is 'be proud of + noun or -ing verb': 'proud of her achievements', 'proud of being part o。",
+   "noteCn": "proud 后固定用介词 of,结构为 be proud of + 名词/动名词:proud of her achievements/proud of being part of the team。"
   },
   {
    "id": "tglexi62",
    "type": "lexis",
    "wrong": "Responsible of",
    "right": "Responsible for",
-   "note": "The adjective 'responsible' is followed by 'for', not 'of'. The structure is 'be responsible for + noun or -ing verb': 'responsible for the project', 'responsible for managing the 。"
+   "note": "The adjective 'responsible' is followed by 'for', not 'of'. The structure is 'be responsible for + noun or -ing verb': 'responsible for the project', 'responsible for managing the 。",
+   "noteCn": "responsible 后接介词 for,结构为 be responsible for + 名词/动名词:responsible for the project/responsible for managing the team。"
   },
   {
    "id": "tglexi63",
    "type": "lexis",
    "wrong": "Explain about",
    "right": "Explain (no 'about' needed)",
-   "note": "Like 'discuss', 'explain' is a transitive verb that takes its object directly: 'explain the situation', not 'explain about the situation'. However, you can say 'explain to me about。"
+   "note": "Like 'discuss', 'explain' is a transitive verb that takes its object directly: 'explain the situation', not 'explain about the situation'. However, you can say 'explain to me about。",
+   "noteCn": "explain 与 discuss 一样是及物动词,直接接宾语:explain the situation,不加 about;但对人要说 explain to me。"
   },
   {
    "id": "tglexi64",
    "type": "lexis",
    "wrong": "Request for",
    "right": "Request (no 'for' as verb) / A request for (...",
-   "note": "As a verb, 'request' takes its object directly: 'request information', not 'request for information'. As a noun, 'a request for' is correct: 'a request for information'. The verb a。"
+   "note": "As a verb, 'request' takes its object directly: 'request information', not 'request for information'. As a noun, 'a request for' is correct: 'a request for information'. The verb a。",
+   "noteCn": "request 作动词时直接接宾语:request information,不加 for;作名词时才用 a request for:a request for information。"
   },
   {
    "id": "tglexi65",
    "type": "lexis",
    "wrong": "Enter to",
    "right": "Enter (no 'to' needed)",
-   "note": "'Enter' is a transitive verb that takes its object directly: 'enter the room', not 'enter to the room'. The confusion may come from the noun 'entrance', which can take 'to': 'the e。"
+   "note": "'Enter' is a transitive verb that takes its object directly: 'enter the room', not 'enter to the room'. The confusion may come from the noun 'entrance', which can take 'to': 'the e。",
+   "noteCn": "enter 是及物动词,直接接宾语:enter the room,不加 to;这一错误可能源于名词 entrance 可接 to:the entrance to the building。"
   },
   {
    "id": "tglexi66",
    "type": "lexis",
    "wrong": "Complain of vs Complain about (confused)",
    "right": "Complain about (general) / Complain of (...",
-   "note": "'Complain about' is used for general dissatisfaction: 'complain about the service'. 'Complain of' is used specifically for medical symptoms: 'complain of a headache'. The distincti。"
+   "note": "'Complain about' is used for general dissatisfaction: 'complain about the service'. 'Complain of' is used specifically for medical symptoms: 'complain of a headache'. The distincti。",
+   "noteCn": "complain about 表示一般的不满:complain about the service;complain of 特指诉说身体症状:complain of a headache。"
   },
   {
    "id": "tglexi67",
    "type": "lexis",
    "wrong": "On accident",
    "right": "By accident",
-   "note": "Common English Grammar Mistakes Handbook 25 The correct phrase is 'by accident', parallel to 'by mistake' and 'by chance'. 'On accident' is a non-standard variation that has become。"
+   "note": "Common English Grammar Mistakes Handbook 25 The correct phrase is 'by accident', parallel to 'by mistake' and 'by chance'. 'On accident' is a non-standard variation that has become。",
+   "noteCn": "正确说法是 by accident,与 by mistake/by chance 平行;on accident 是非标准说法,多见于美国儿童口语。"
   },
   {
    "id": "tglexi68",
    "type": "lexis",
    "wrong": "Capable to",
    "right": "Capable of",
-   "note": "The adjective 'capable' is always followed by the preposition 'of', not 'to'. The structure is 'capable of + noun or -ing verb': 'capable of great things', 'capable of solving the 。"
+   "note": "The adjective 'capable' is always followed by the preposition 'of', not 'to'. The structure is 'capable of + noun or -ing verb': 'capable of great things', 'capable of solving the 。",
+   "noteCn": "capable 后固定用介词 of,结构为 capable of + 名词/动名词:capable of great things/capable of solving the problem。"
   },
   {
    "id": "tglexi69",
    "type": "lexis",
    "wrong": "Fond for",
    "right": "Fond of",
-   "note": "The adjective 'fond' is always followed by the preposition 'of', not 'for'. The structure is 'be fond of + noun or -ing verb': 'fond of chocolate', 'fond of reading'. This is a fix。"
+   "note": "The adjective 'fond' is always followed by the preposition 'of', not 'for'. The structure is 'be fond of + noun or -ing verb': 'fond of chocolate', 'fond of reading'. This is a fix。",
+   "noteCn": "fond 后固定用介词 of,结构为 be fond of + 名词/动名词:fond of chocolate/fond of reading。"
   },
   {
    "id": "tglexi70",
    "type": "lexis",
    "wrong": "Accused for",
    "right": "Accused of",
-   "note": "The verb 'accuse' and the adjective 'accused' are always followed by 'of', not 'for'. The structure is 'accuse someone of + noun or -ing verb': 'accused of theft', 'accused of chea。"
+   "note": "The verb 'accuse' and the adjective 'accused' are always followed by 'of', not 'for'. The structure is 'accuse someone of + noun or -ing verb': 'accused of theft', 'accused of chea。",
+   "noteCn": "accuse/accused 后固定用介词 of,结构为 accuse sb of + 名词/动名词:accused of theft/accused of cheating。"
   },
   {
    "id": "tglexi71",
    "type": "lexis",
    "wrong": "Since vs For (confused)",
    "right": "Since (specific point in time) / For (duration)",
-   "note": "'Since' is used with a specific point in time when something started: 'since 2020', 'since Monday', 'since I was a child'. 'For' is used with a duration or period of time: 'for thr。"
+   "note": "'Since' is used with a specific point in time when something started: 'since 2020', 'since Monday', 'since I was a child'. 'For' is used with a duration or period of time: 'for thr。",
+   "noteCn": "since 用于具体的时间起点:since 2020/since Monday/since I was a child;for 用于时间段:for three years/for a long time。"
   },
   {
    "id": "tglexi72",
    "type": "lexis",
    "wrong": "During vs For vs While (confused)",
    "right": "During + noun / For + duration / While + c...",
-   "note": "'During' is a preposition used with nouns: 'during the meeting'. 'For' is a preposition used with durations: 'for two hours'. 'While' is a conjunction used with a full clause (subj。"
+   "note": "'During' is a preposition used with nouns: 'during the meeting'. 'For' is a preposition used with durations: 'for two hours'. 'While' is a conjunction used with a full clause (subj。",
+   "noteCn": "during 是介词,后接名词:during the meeting;for 接时间段:for two hours;while 是连词,后接完整从句:while I was sleeping。"
   },
   {
    "id": "tglexi73",
    "type": "lexis",
    "wrong": "In/On/At (time and place) confused",
    "right": "In (months, years, cities) / On (days, dates, ...",
-   "note": "For time: 'at' for specific times (at 3 pm), 'on' for days and dates (on Monday, on July 4th), 'in' for months, years, seasons (in July, in 2024, in summer). For place: 'at' for sp。"
+   "note": "For time: 'at' for specific times (at 3 pm), 'on' for days and dates (on Monday, on July 4th), 'in' for months, years, seasons (in July, in 2024, in summer). For place: 'at' for sp。",
+   "noteCn": "时间:at 用于具体时刻(at 3 pm),on 用于日期和星期(on Monday/on July 4th),in 用于月份、年份、季节(in July/in 2024);地点:at 用于具体位置,on 用于表面,in 用于内部。"
   },
   {
    "id": "tglexi74",
    "type": "lexis",
    "wrong": "To vs For (purpose) confused",
    "right": "To + verb / For + noun (when expressing ...",
-   "note": "When expressing purpose, use 'to + base verb' if you are describing an action: 'I went to the store to buy milk'. Use 'for + noun' if you are describing a thing or purpose: 'I went。"
+   "note": "When expressing purpose, use 'to + base verb' if you are describing an action: 'I went to the store to buy milk'. Use 'for + noun' if you are describing a thing or purpose: 'I went。",
+   "noteCn": "表示目的时,描述动作用 to + 动词原形:I went to the store to buy milk;描述事物或用途用 for + 名词:a machine for making coffee。"
   },
   {
    "id": "tglexi75",
    "type": "lexis",
    "wrong": "By vs With (method) confused",
    "right": "By (method/process) / With (tool/instrument)",
-   "note": "'By' is used to describe the method or process: 'travel by train', 'paid by credit card', 'written by hand'. 'With' is used to describe the tool or instrument used: 'cut with a kni。"
+   "note": "'By' is used to describe the method or process: 'travel by train', 'paid by credit card', 'written by hand'. 'With' is used to describe the tool or instrument used: 'cut with a kni。",
+   "noteCn": "by 表示方式、手段或途径:travel by train/paid by credit card/written by hand;with 表示使用的具体工具:cut with a knife/write with a pen。"
   },
   {
    "id": "tglexi76",
    "type": "lexis",
    "wrong": "About vs Of (after verbs) confused",
    "right": "About (detailed) / Of (brief mention)",
-   "note": "After verbs like 'talk', 'think', 'hear', and 'know', 'about' is used when referring to the topic in detail: 'I heard about the accident'. 'Of' is used for brief mention or awarene。"
+   "note": "After verbs like 'talk', 'think', 'hear', and 'know', 'about' is used when referring to the topic in detail: 'I heard about the accident'. 'Of' is used for brief mention or awarene。",
+   "noteCn": "talk/think/hear/know 等动词后,about 表示详细谈论某话题:I heard about the accident;of 表示简单提及或知道有:I heard of that writer。"
   },
   {
    "id": "tggram77",
    "type": "grammar",
    "wrong": "Much people",
    "right": "Many people",
-   "note": "'Much' is used only with uncountable nouns (water, time, money). 'Many' is used only with countable plural nouns (people, books, cars). 'People' is countable (one person, two peopl。"
+   "note": "'Much' is used only with uncountable nouns (water, time, money). 'Many' is used only with countable plural nouns (people, books, cars). 'People' is countable (one person, two peopl。",
+   "noteCn": "much 只修饰不可数名词(water/time/money);many 只修饰可数复数名词(people/books/cars);people 是可数名词,要用 many。"
   },
   {
    "id": "tggram78",
    "type": "grammar",
    "wrong": "Less people",
    "right": "Fewer people",
-   "note": "'Less' is used with uncountable nouns: 'less water', 'less time'. 'Fewer' is used with countable plural nouns: 'fewer people', 'fewer cars'. 'People' is countable, so 'fewer' is co。"
+   "note": "'Less' is used with uncountable nouns: 'less water', 'less time'. 'Fewer' is used with countable plural nouns: 'fewer people', 'fewer cars'. 'People' is countable, so 'fewer' is co。",
+   "noteCn": "less 用于不可数名词:less water/less time;fewer 用于可数复数名词:fewer people/fewer cars;people 可数,应用 fewer。"
   },
   {
    "id": "tggram79",
    "type": "grammar",
    "wrong": "Little vs Few (confused)",
    "right": "Little (uncountable) / Few (countable)",
-   "note": "'Little' is used with uncountable nouns: 'little water', 'little time'. 'Few' is used with countable plural nouns: 'few friends', 'few options'. Both have negative connotations (no。"
+   "note": "'Little' is used with uncountable nouns: 'little water', 'little time'. 'Few' is used with countable plural nouns: 'few friends', 'few options'. Both have negative connotations (no。",
+   "noteCn": "little 用于不可数名词:little water/little time;few 用于可数复数名词:few friends/few options;两者都含「不足」的否定意味。"
   },
   {
    "id": "tggram80",
    "type": "grammar",
    "wrong": "Many vs Much (confused)",
    "right": "Many (countable) / Much (uncountable)",
-   "note": "'Many' is used with countable plural nouns: 'many books', 'many people'. 'Much' is used with uncountable nouns: 'much water', 'much information'. The rule is the same as for 'fewer。"
+   "note": "'Many' is used with countable plural nouns: 'many books', 'many people'. 'Much' is used with uncountable nouns: 'much water', 'much information'. The rule is the same as for 'fewer。",
+   "noteCn": "many 用于可数复数名词:many books/many people;much 用于不可数名词:much water/much information;与 fewer/less 的区分逻辑相同。"
   },
   {
    "id": "tggram81",
    "type": "grammar",
    "wrong": "Too much vs Too many (confused)",
    "right": "Too much (uncountable) / Too many (coun...",
-   "note": "'Too much' is used with uncountable nouns: 'too much sugar', 'too much noise'. 'Too many' is used with countable plural nouns: 'too many people', 'too many questions'. Both indicat。"
+   "note": "'Too much' is used with uncountable nouns: 'too much sugar', 'too much noise'. 'Too many' is used with countable plural nouns: 'too many people', 'too many questions'. Both indicat。",
+   "noteCn": "too much 用于不可数名词:too much sugar/too much noise;too many 用于可数复数名词:too many people/too many questions;都表示「过多」。"
   },
   {
    "id": "tggram82",
    "type": "grammar",
    "wrong": "Some vs Any (confused)",
    "right": "Some (positive statements, offers) / Any (n...",
-   "note": "In general, 'some' is used in positive statements: 'I have some friends'. 'Any' is used in negatives and questions: 'I don't have any friends', 'Do you have any friends?'. However,。"
+   "note": "In general, 'some' is used in positive statements: 'I have some friends'. 'Any' is used in negatives and questions: 'I don't have any friends', 'Do you have any friends?'. However,。",
+   "noteCn": "一般规则:some 用于肯定句:I have some friends;any 用于否定句和疑问句:I don't have any friends;但表示请求、提议的问句也用 some。"
   },
   {
    "id": "tggram83",
    "type": "grammar",
    "wrong": "So much vs So many (confused)",
    "right": "So much (uncountable) / So many (counta...",
-   "note": "'So much' is used with uncountable nouns: 'so much love', 'so much work'. 'So many' is used with countable plural nouns: 'so many people', 'so many options'. Both are intensifiers 。"
+   "note": "'So much' is used with uncountable nouns: 'so much love', 'so much work'. 'So many' is used with countable plural nouns: 'so many people', 'so many options'. Both are intensifiers 。",
+   "noteCn": "so much 用于不可数名词:so much love/so much work;so many 用于可数复数名词:so many people/so many options;两者都是加强语气的表达。"
   },
   {
    "id": "tggram84",
    "type": "grammar",
    "wrong": "A few vs Few (confused)",
    "right": "A few (some, positive) / Few (not many, neg...",
-   "note": "This is a subtle but important distinction. 'A few' means 'some' or 'a small number' - it has a positive connotation: 'I have a few friends' (I have some). 'Few' without 'a' means 。"
+   "note": "This is a subtle but important distinction. 'A few' means 'some' or 'a small number' - it has a positive connotation: 'I have a few friends' (I have some). 'Few' without 'a' means 。",
+   "noteCn": "a few 表示「有一些」,含肯定意味:I have a few friends(我有一些朋友);few 不带 a 表示「几乎没有」,含否定意味:I have few friends(我几乎没朋友)。"
   },
   {
    "id": "tggram85",
    "type": "grammar",
    "wrong": "A little vs Little (confused)",
    "right": "A little (some, positive) / Little (not much,...",
-   "note": "Like 'a few' vs 'few', the article 'a' changes the meaning. 'A little' means 'some' or 'a small amount' - positive connotation: 'I have a little money' (I have some). 'Little' with。"
+   "note": "Like 'a few' vs 'few', the article 'a' changes the meaning. 'A little' means 'some' or 'a small amount' - positive connotation: 'I have a little money' (I have some). 'Little' with。",
+   "noteCn": "与 a few/few 的区别同理,冠词 a 改变含义:a little 表示「有一点儿」(肯定):I have a little money;little 表示「几乎没有」(否定)。"
   },
   {
    "id": "tggram86",
    "type": "grammar",
    "wrong": "Several vs Some (confused)",
    "right": "Several (3-7, more specific) / Some (unspeci...",
-   "note": "'Several' typically refers to a small number, usually between three and seven: 'several people', 'several options'. 'Some' is more general and can refer to any unspecified amount, 。"
+   "note": "'Several' typically refers to a small number, usually between three and seven: 'several people', 'several options'. 'Some' is more general and can refer to any unspecified amount, 。",
+   "noteCn": "several 通常指三到七个小数目:several people/several options;some 更笼统,可指任何不特定的量。"
   },
   {
    "id": "tggram87",
    "type": "grammar",
    "wrong": "Plenty of vs A lot of (confused)",
    "right": "Plenty of (more than enough) / A lot of (a l...",
-   "note": "'Plenty of' means 'more than enough' or 'a sufficient amount': 'plenty of time', 'plenty of food'. 'A lot of' simply means 'a large amount' without implying sufficiency: 'a lot of 。"
+   "note": "'Plenty of' means 'more than enough' or 'a sufficient amount': 'plenty of time', 'plenty of food'. 'A lot of' simply means 'a large amount' without implying sufficiency: 'a lot of 。",
+   "noteCn": "plenty of 表示「足够、绰绰有余」:plenty of time/plenty of food;a lot of 只表示「大量」,不含「充足」意味。"
   },
   {
    "id": "tgcohe88",
    "type": "coherence",
    "wrong": "Return back",
    "right": "Return",
-   "note": "'Return' already means 'to go back' or 'to give back', so adding 'back' is redundant - it repeats meaning that is already contained in 'return'. The same applies to 'return back to。"
+   "note": "'Return' already means 'to go back' or 'to give back', so adding 'back' is redundant - it repeats meaning that is already contained in 'return'. The same applies to 'return back to。",
+   "noteCn": "return 本身已含「回、还」之意,再加 back 语义重复;return back to 同理多余,直接用 return (to)。"
   },
   {
    "id": "tgcohe89",
    "type": "coherence",
    "wrong": "Repeat again",
    "right": "Repeat",
-   "note": "'Repeat' already means 'to say or do again', so adding 'again' is redundant. The word 'again' is built into the meaning of 'repeat'. You can say 'say it again' (where 'say' is the 。"
+   "note": "'Repeat' already means 'to say or do again', so adding 'again' is redundant. The word 'again' is built into the meaning of 'repeat'. You can say 'say it again' (where 'say' is the 。",
+   "noteCn": "repeat 本身已含「再次」之意(again 已内置在词义里),再加 again 重复;要表达「再说一遍」可以说 say it again。"
   },
   {
    "id": "tgcohe90",
    "type": "coherence",
    "wrong": "Advance planning",
    "right": "Planning",
-   "note": "By definition, planning is something done in advance - you cannot plan after the fact. Therefore 'advance planning' is redundant. Just 'planning' is sufficient. The same applies to。"
+   "note": "By definition, planning is something done in advance - you cannot plan after the fact. Therefore 'advance planning' is redundant. Just 'planning' is sufficient. The same applies to。",
+   "noteCn": "planning 从定义上就是事先进行的,不可能「事后计划」,advance 语义重复;直接说 planning 即可。"
   },
   {
    "id": "tgcohe91",
    "type": "coherence",
    "wrong": "Free gift",
    "right": "Gift",
-   "note": "A gift is by definition something given without payment - it is inherently free. Adding 'free' to 'gift' is redundant. This phrase is often used in marketing to make offers sound m。"
+   "note": "A gift is by definition something given without payment - it is inherently free. Adding 'free' to 'gift' is redundant. This phrase is often used in marketing to make offers sound m。",
+   "noteCn": "gift 从定义上就是无偿赠送的,本身就「免费」,加 free 语义重复;这一说法常见于营销文案,正式写作应避免。"
   },
   {
    "id": "tgcohe92",
    "type": "coherence",
    "wrong": "End result",
    "right": "Result",
-   "note": "A result is by definition the end or outcome of a process. Adding 'end' to 'result' is redundant. Just 'result' or 'final outcome' is sufficient, but not 'end result'. This phrase 。"
+   "note": "A result is by definition the end or outcome of a process. Adding 'end' to 'result' is redundant. Just 'result' or 'final outcome' is sufficient, but not 'end result'. This phrase 。",
+   "noteCn": "result 从定义上就是过程的最终产出,end 语义重复;说 result 或 final outcome 都可以,但不说 end result。"
   },
   {
    "id": "tgcohe93",
    "type": "coherence",
    "wrong": "Final outcome",
    "right": "Outcome",
-   "note": "An outcome is by definition the final result of a process or event. Adding 'final' to 'outcome' is redundant - an outcome is always final. Just 'outcome' is sufficient. This phrase。"
+   "note": "An outcome is by definition the final result of a process or event. Adding 'final' to 'outcome' is redundant - an outcome is always final. Just 'outcome' is sufficient. This phrase。",
+   "noteCn": "outcome 从定义上就是最终结果,final 语义重复;直接用 outcome 即可。"
   },
   {
    "id": "tgcohe94",
    "type": "coherence",
    "wrong": "Past history",
    "right": "History",
-   "note": "History is by definition about the past - there is no 'future history'. Adding 'past' to 'history' is redundant. The phrase 'past history' is sometimes used in medical or legal con。"
+   "note": "History is by definition about the past - there is no 'future history'. Adding 'past' to 'history' is redundant. The phrase 'past history' is sometimes used in medical or legal con。",
+   "noteCn": "history 从定义上就是关于过去的事,不存在「未来的历史」,past 语义重复;past history 仅见于医学、法律等特定语境。"
   },
   {
    "id": "tgcohe95",
    "type": "coherence",
    "wrong": "Close proximity",
    "right": "Proximity",
-   "note": "Proximity already means 'closeness' or 'nearness' - the word 'close' is built into its meaning. Therefore 'close proximity' is redundant. Just 'proximity' or 'in close proximity' w。"
+   "note": "Proximity already means 'closeness' or 'nearness' - the word 'close' is built into its meaning. Therefore 'close proximity' is redundant. Just 'proximity' or 'in close proximity' w。",
+   "noteCn": "proximity 本身就是「接近、邻近」之意,close 已内置在词义中,close proximity 语义重复;正式写作直接用 proximity。"
   }
  ]
 }

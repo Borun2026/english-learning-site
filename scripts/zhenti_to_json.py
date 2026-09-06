@@ -13,6 +13,8 @@ import os
 import re
 import sys
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -174,7 +176,7 @@ def main():
                 "sentences": sentences_from_passage(passage),
                 "questions": questions,
             }
-            with open(os.path.join(outdir, "cloze.json"), "w", encoding="utf-8") as f:
+            with open(safe_join(outdir, "cloze.json"), "w", encoding="utf-8") as f:
                 json.dump(article, f, ensure_ascii=False, indent=1)
             items.append({"id": f"z{year}-cloze-0", "section": "cloze", "title": "完形填空"})
 
@@ -207,7 +209,7 @@ def main():
                 "sentences": sentences_from_passage(passage),
                 "questions": questions,
             }
-            with open(os.path.join(outdir, f"reading-{n}.json"), "w", encoding="utf-8") as f:
+            with open(safe_join(outdir, f"reading-{n}.json"), "w", encoding="utf-8") as f:
                 json.dump(article, f, ensure_ascii=False, indent=1)
             items.append({"id": f"z{year}-reading-{n}", "section": "reading", "title": f"Reading Text {n}"})
 
@@ -215,7 +217,7 @@ def main():
         missing = [no for no in range(1, 41) if no not in answers or answers[no]["answer"] is None]
         print(f"{year}: 阅读={len(items)-1} 完形=1 无答案题={missing}")
 
-    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as f:
+    with open(safe_join(OUT, "index.json"), "w", encoding="utf-8") as f:
         json.dump({"years": index_years}, f, ensure_ascii=False, indent=1)
     print("index.json written")
 

@@ -10,6 +10,8 @@
 import json
 import os
 
+from pathsafe import safe_join
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "public", "content")
 
@@ -51,7 +53,7 @@ def main():
         "links": links,
     }
     os.makedirs(os.path.join(CONTENT, "curriculum"), exist_ok=True)
-    with open(os.path.join(CONTENT, "curriculum", "nce-links.json"), "w", encoding="utf-8") as f:
+    with open(safe_join(CONTENT, "curriculum", "nce-links.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
         f.write("\n")
     print("已生成 nce-links.json:", len(links), "个单元")

@@ -228,6 +228,19 @@ func ipFromAddr(a net.Addr) net.IP {
 	}
 }
 
+// isSafeLocalURL 仅放行指向本机回环地址的 http URL,拒绝其他协议/远程地址与控制字符,
+// 避免浏览器启动命令被注入任意参数。
+func isSafeLocalURL(raw string) bool {
+	if strings.IndexFunc(raw, func(r rune) bool { return r < 0x20 || r == 0x7f }) >= 0 {
+		return false
+	}
+	u, err := url.Parse(raw)
+	if err != nil || u.Scheme != "http" {
+		return false
+	}
+	return isLoopbackOrigin(raw)
+}
+
 func openBrowser(url string) {
 	for attempt := 0; attempt < 3; attempt++ {
 		if attempt > 0 {
@@ -241,6 +254,9 @@ func openBrowser(url string) {
 }
 
 func launchBrowser(url string) bool {
+	if !isSafeLocalURL(url) {
+		return false
+	}
 	var cmds []*exec.Cmd
 	switch runtime.GOOS {
 	case "windows":

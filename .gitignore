@@ -1,5 +1,6 @@
 node_modules/
 dist/
+.mimosa/
 __pycache__/
 *.pyc
 .vite/

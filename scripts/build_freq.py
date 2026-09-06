@@ -7,6 +7,8 @@ import json
 import os
 import sys
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -14,7 +16,7 @@ except Exception:
 
 SITE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(os.path.dirname(SITE_ROOT), "01_词库", "考研词频表", "netem_full_list.json")
-OUT = os.path.join(SITE_ROOT, "public", "content", "freq.json")
+OUT = safe_join(SITE_ROOT, "public", "content", "freq.json")
 
 
 def main():

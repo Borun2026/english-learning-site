@@ -26,8 +26,9 @@ import json
 import sys
 import time
 import urllib.error
-import urllib.request
 from pathlib import Path
+
+from pathsafe import safe_urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 CURRICULUM_DIR = ROOT / "public" / "content" / "curriculum"
@@ -81,13 +82,13 @@ class PiperClient:
 
     def _post(self, path: str, body: str, as_json: bool) -> bytes:
         data = json.dumps({"text": body.strip()}) if as_json else body.strip().encode("utf-8")
-        req = urllib.request.Request(
+        with safe_urlopen(
             self.base + path,
+            timeout=self.timeout,
             data=data.encode("utf-8") if isinstance(data, str) else data,
-            method="POST",
             headers={"Content-Type": "application/json" if as_json else "text/plain; charset=utf-8"},
-        )
-        with urllib.request.urlopen(req, timeout=self.timeout) as resp:
+            method="POST",
+        ) as resp:
             return resp.read()
 
     def synthesize(self, text: str) -> bytes:

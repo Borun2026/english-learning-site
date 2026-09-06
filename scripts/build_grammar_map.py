@@ -9,6 +9,8 @@ import json
 import os
 import sys
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding='utf-8')
 except Exception:
@@ -41,7 +43,7 @@ def main():
             })
 
     out = {"version": 1, "nodes": nodes}
-    dest = os.path.join(CONTENT, "grammar-map.json")
+    dest = safe_join(CONTENT, "grammar-map.json")
     with open(dest, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     print(f"grammar-map.json written: {len(nodes)} nodes")

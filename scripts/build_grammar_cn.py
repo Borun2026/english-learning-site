@@ -14,9 +14,11 @@ import json
 import os
 import re
 
+from pathsafe import safe_join
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "public", "content")
-OUT = os.path.join(CONTENT, "grammar-cn.json")
+OUT = safe_join(CONTENT, "grammar-cn.json")
 
 # ---------- 规则级中文讲解 ----------
 RULE_CN = {

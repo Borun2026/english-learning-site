@@ -11,6 +11,8 @@ import json
 import os
 import re
 
+from pathsafe import safe_join
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "public", "content")
 
@@ -54,13 +56,13 @@ def main():
     for base, dirs, files in os.walk(os.path.join(CONTENT, "zhenti")):
         for fn in files:
             if fn.endswith(".json"):
-                n = process(os.path.join(base, fn))
+                n = process(safe_join(base, fn))
                 if n:
                     total_files += 1
                     total += n
                     print(f"  {os.path.relpath(os.path.join(base, fn), CONTENT)}: {n} 处")
     for fn in os.listdir(os.path.join(CONTENT, "curriculum")):
-        p = os.path.join(CONTENT, "curriculum", fn, "exam.json")
+        p = safe_join(CONTENT, "curriculum", fn, "exam.json")
         if os.path.exists(p):
             n = process(p)
             if n:

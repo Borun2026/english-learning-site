@@ -11,10 +11,12 @@ import json
 import os
 import re
 
+from pathsafe import safe_join
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUBLIC = os.path.join(ROOT, "public", "content")
 REF_PATH = os.path.join(PUBLIC, "grammar-reference.json")
-OUT_PATH = os.path.join(PUBLIC, "cefr-profile.json")
+OUT_PATH = safe_join(PUBLIC, "cefr-profile.json")
 
 # 手写的级别画像(A0-C2 的 can/entry/exit 与 blocks/microGoals)
 HAND = [

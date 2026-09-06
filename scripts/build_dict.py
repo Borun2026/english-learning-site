@@ -4,6 +4,8 @@ import json
 import os
 import sys
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding='utf-8')
 except Exception:
@@ -264,7 +266,7 @@ def main():
 
     for letter in sorted(by_letter):
         by_letter[letter].sort(key=lambda e: e["word"])
-        out = os.path.join(OUT_DIR, letter + ".json")
+        out = safe_join(OUT_DIR, letter + ".json")
         with open(out, "w", encoding="utf-8") as f:
             json.dump(by_letter[letter], f, ensure_ascii=False, separators=(",", ":"))
 

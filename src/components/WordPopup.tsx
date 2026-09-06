@@ -240,7 +240,11 @@ export default function WordPopup({ word, x, y, onClose, onSpeak }: Props) {
               >
                 ✓ 快标掌握
               </button>
-              <Link to={'/dict?q=' + encodeURIComponent(dict?.word ?? word)} className="btn small ghost">
+              <Link
+                to={'/dict?q=' + encodeURIComponent(dict?.word ?? word)}
+                className="btn small ghost"
+                onClick={onClose}
+              >
                 完整词条 →
               </Link>
             </div>

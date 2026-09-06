@@ -13,6 +13,8 @@ import os
 import re
 import sys
 
+from pathsafe import safe_join
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -44,7 +46,7 @@ def sentences_from_passage(passage):
 
 def rebuild(year):
     raw_p = os.path.join(RAW, str(year), "cloze.txt")
-    json_p = os.path.join(OUT, str(year), "cloze.json")
+    json_p = safe_join(OUT, str(year), "cloze.json")
     if not os.path.exists(raw_p) or not os.path.exists(json_p):
         print(year, "缺少文件,跳过")
         return False

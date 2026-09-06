@@ -9,6 +9,8 @@ import json
 import os
 import sys
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -31,7 +33,7 @@ def main():
         return 0
     print("OCR 管线骨架已就位。请按 Vision API 接入后补识别逻辑;本次未调用网络。")
     os.makedirs(OUT_DIR, exist_ok=True)
-    sample = os.path.join(OUT_DIR, "sample.json")
+    sample = safe_join(OUT_DIR, "sample.json")
     if not os.path.exists(sample):
         with open(sample, "w", encoding="utf-8") as f:
             json.dump([{"word": "example", "cn": "例子", "phon": "/ɪɡˈzɑːmpl/"}], f, ensure_ascii=False, indent=2)

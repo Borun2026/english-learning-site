@@ -13,9 +13,11 @@ import json
 import os
 import re
 
+from pathsafe import safe_join
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "public", "content")
-OUT_DOC = os.path.join(ROOT, "docs", "p3-4-review-data.md")
+OUT_DOC = safe_join(ROOT, "docs", "p3-4-review-data.md")
 
 LEMMA = {
     "went": "go", "gone": "go", "going": "go", "goes": "go", "was": "be", "were": "be", "been": "be",

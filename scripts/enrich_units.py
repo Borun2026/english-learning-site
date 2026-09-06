@@ -18,6 +18,8 @@ import os
 import re
 import sys
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding='utf-8')
 except Exception:
@@ -133,9 +135,9 @@ def main():
     for u in units:
         uid = u["id"]
         adir = os.path.join(CURR, uid)
-        ap = os.path.join(adir, "article.json")
+        ap = safe_join(CURR, uid, "article.json")
         gp = os.path.join(adir, "grammar.json")
-        ep = os.path.join(adir, "exam.json")
+        ep = safe_join(CURR, uid, "exam.json")
         a = load_json(ap)
         g = load_json(gp)
         grammar_id = g.get("grammarId") or g.get("id")

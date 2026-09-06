@@ -1,0 +1,502 @@
+{
+ "version": 1,
+ "type": "phonemes",
+ "source": "经典 DJ 48 音标体系(英式),发音要领人工整理(仅供本地个人学习)",
+ "groups": [
+  {
+   "id": "vowel-long",
+   "name": "长元音",
+   "desc": "发音时长较长,口型肌肉保持紧张,注意把音「拖够长」。",
+   "phonemes": [
+    {
+     "id": "i",
+     "symbol": "/iː/",
+     "keyword": "see",
+     "keywordIpa": "siː",
+     "examples": ["eat", "team", "three"],
+     "tip": "嘴角向两侧拉开呈微笑状,舌前部抬高靠近上颚,唇形扁平,声音拉长。",
+     "trap": "汉语「衣」舌位更高更松,英语 /iː/ 舌位略低、肌肉更紧张;并注意与短音 /ɪ/ 的长短之别(sheep 与 ship)。"
+    },
+    {
+     "id": "ar",
+     "symbol": "/ɑː/",
+     "keyword": "car",
+     "keywordIpa": "kɑː",
+     "examples": ["far", "father", "ask"],
+     "tip": "口张大,舌身低平后缩,不圆唇,声音延长。",
+     "trap": "不要读成汉语「啊」的松散音;美音中 r 音节常卷舌(car 读 /kɑːr/)。"
+    },
+    {
+     "id": "or",
+     "symbol": "/ɔː/",
+     "keyword": "door",
+     "keywordIpa": "dɔː",
+     "examples": ["more", "four", "ball"],
+     "tip": "双唇收圆略向前突,舌后部抬高,声音延长。",
+     "trap": "不要读成汉语「哦」的平直音;英音不卷舌,美音常卷舌(door 读 /dɔːr/)。"
+    },
+    {
+     "id": "oo",
+     "symbol": "/uː/",
+     "keyword": "food",
+     "keywordIpa": "fuːd",
+     "examples": ["blue", "moon", "two"],
+     "tip": "双唇收圆前突,舌后部抬高,口腔通道窄长,声音延长。",
+     "trap": "汉语「乌」唇形较松,英语 /uː/ 唇更圆更紧;与短音 /ʊ/ 区分(food 与 foot)。"
+    },
+    {
+     "id": "er",
+     "symbol": "/ɜː/",
+     "keyword": "bird",
+     "keywordIpa": "bɜːd",
+     "examples": ["her", "work", "learn"],
+     "tip": "口半开,舌位居中,双唇扁平微开,声音延长。",
+     "trap": "汉语没有这个中央元音;英音不卷舌,美音必须卷舌(bird 读 /bɜːrd/)。"
+    }
+   ]
+  },
+  {
+   "id": "vowel-short",
+   "name": "短元音",
+   "desc": "发音短促干脆,肌肉放松,切忌读成汉语式的饱满长音。",
+   "phonemes": [
+    {
+     "id": "i-short",
+     "symbol": "/ɪ/",
+     "keyword": "sit",
+     "keywordIpa": "sɪt",
+     "examples": ["big", "fish", "city"],
+     "tip": "嘴微开,舌前部略抬高,唇形扁平放松,发音短促。",
+     "trap": "最易与 /iː/ 混淆:sit 不是 seat,口更开、更松、更短。"
+    },
+    {
+     "id": "e",
+     "symbol": "/e/",
+     "keyword": "bed",
+     "keywordIpa": "bed",
+     "examples": ["ten", "best", "head"],
+     "tip": "舌前部稍抬,口半开,唇形扁平,短促。",
+     "trap": "不要读成汉语「哎」;口型比 /æ/ 小,bed 与 bad 就差在这里。"
+    },
+    {
+     "id": "ae",
+     "symbol": "/æ/",
+     "keyword": "cat",
+     "keywordIpa": "kæt",
+     "examples": ["map", "back", "hand"],
+     "tip": "口张大,舌前部压低,嘴角向两侧拉伸,短促。",
+     "trap": "汉语没有这个音,不要读成 /e/ 或「啊」;bad 与 bed 的区分全靠它。"
+    },
+    {
+     "id": "o-short",
+     "symbol": "/ɒ/",
+     "keyword": "hot",
+     "keywordIpa": "hɒt",
+     "examples": ["box", "stop", "watch"],
+     "tip": "口大开,舌身后缩,双唇收圆(英音),短促。",
+     "trap": "美音多读不圆唇的 /ɑː/(hot);注意与长音 /ɔː/ 区分口型和时长。"
+    },
+    {
+     "id": "uh",
+     "symbol": "/ʌ/",
+     "keyword": "cup",
+     "keywordIpa": "kʌp",
+     "examples": ["sun", "love", "come"],
+     "tip": "口半开,舌身平放略后缩,双唇扁平,短促。",
+     "trap": "不要读成汉语「阿」;与 /ɑː/ 相比口更小、位置更靠中央。"
+    },
+    {
+     "id": "u-short",
+     "symbol": "/ʊ/",
+     "keyword": "book",
+     "keywordIpa": "bʊk",
+     "examples": ["good", "put", "full"],
+     "tip": "双唇收圆但不前突,舌后部抬起,口腔放松,短促。",
+     "trap": "易与 /uː/ 混淆:good 不是 goosed 的长音,口更松更小。"
+    },
+    {
+     "id": "schwa",
+     "symbol": "/ə/",
+     "keyword": "about",
+     "keywordIpa": "əˈbaʊt",
+     "examples": ["banana", "sofa", "teacher"],
+     "tip": "口自然半开,舌位居中,全身放松,极短促;几乎只出现在非重读音节。",
+     "trap": "英语最常用的音;切勿把非重读音节读成饱满元音,banana 不是「巴那那」。"
+    }
+   ]
+  },
+  {
+   "id": "diphthong",
+   "name": "双元音",
+   "desc": "由一个元音自然滑向另一个元音,前重后轻,中间不能停顿。",
+   "phonemes": [
+    {
+     "id": "ei",
+     "symbol": "/eɪ/",
+     "keyword": "day",
+     "keywordIpa": "deɪ",
+     "examples": ["make", "rain", "they"],
+     "tip": "由 /e/ 滑向 /ɪ/,前重后轻,口型由半开滑到扁。",
+     "trap": "不要读成汉语「诶」的单一音,要有明显滑动过程。"
+    },
+    {
+     "id": "ai",
+     "symbol": "/aɪ/",
+     "keyword": "time",
+     "keywordIpa": "taɪm",
+     "examples": ["like", "night", "my"],
+     "tip": "由 /a/ 滑向 /ɪ/,口由大开滑到半合,唇形由开到扁。",
+     "trap": "不要读成汉语「爱」;起始口更大,滑动更充分。"
+    },
+    {
+     "id": "oi",
+     "symbol": "/ɔɪ/",
+     "keyword": "boy",
+     "keywordIpa": "bɔɪ",
+     "examples": ["toy", "noise", "enjoy"],
+     "tip": "由 /ɔ/ 滑向 /ɪ/,先圆唇后扁唇。",
+     "trap": "圆唇要收到位再滑动;汉语没有这个组合。"
+    },
+    {
+     "id": "eu",
+     "symbol": "/əʊ/",
+     "keyword": "go",
+     "keywordIpa": "gəʊ",
+     "examples": ["home", "no", "boat"],
+     "tip": "由央元音 /ə/ 滑向 /ʊ/,唇形由自然滑到收圆。",
+     "trap": "美音标作 /oʊ/;不要读成汉语「欧」的平直音。"
+    },
+    {
+     "id": "au",
+     "symbol": "/aʊ/",
+     "keyword": "now",
+     "keywordIpa": "naʊ",
+     "examples": ["house", "out", "down"],
+     "tip": "由 /a/ 滑向 /ʊ/,口由大开滑到收圆。",
+     "trap": "不要读成汉语「凹」;起始口型更大。"
+    },
+    {
+     "id": "ie",
+     "symbol": "/ɪə/",
+     "keyword": "near",
+     "keywordIpa": "nɪə",
+     "examples": ["hear", "idea", "year"],
+     "tip": "由 /ɪ/ 滑向 /ə/,唇形由扁滑到自然放松。",
+     "trap": "英音特征音;美音多读卷舌的 /ɪr/;注意与 /eə/ 区分。"
+    },
+    {
+     "id": "ea",
+     "symbol": "/eə/",
+     "keyword": "hair",
+     "keywordIpa": "heə",
+     "examples": ["care", "there", "air"],
+     "tip": "由 /e/ 滑向 /ə/,口由半开滑到自然。",
+     "trap": "英音特征音;美音多读卷舌的 /er/;不要读成汉语「哎儿」。"
+    },
+    {
+     "id": "ue",
+     "symbol": "/ʊə/",
+     "keyword": "tour",
+     "keywordIpa": "tʊə",
+     "examples": ["pure", "sure", "poor"],
+     "tip": "由 /ʊ/ 滑向 /ə/,先圆唇后放松。",
+     "trap": "现代英音常直接读成 /ɔː/;词典仍标 /ʊə/,两种读法都会遇到。"
+    }
+   ]
+  },
+  {
+   "id": "consonant-pair",
+   "name": "清浊成对辅音",
+   "desc": "十对辅音口型舌位完全相同,只差声带是否振动;词尾清辅音切忌自加元音。",
+   "phonemes": [
+    {
+     "id": "p",
+     "symbol": "/p/",
+     "tag": "清辅音",
+     "keyword": "pen",
+     "keywordIpa": "pen",
+     "examples": ["map", "stop", "paper"],
+     "tip": "双唇闭拢憋气,然后突然打开,送气爆破,声带不振动。",
+     "trap": "词首要送气(pin 像带一股气),s 后不送气(spin);词尾不要读成「pu」。"
+    },
+    {
+     "id": "b",
+     "symbol": "/b/",
+     "tag": "浊辅音",
+     "keyword": "bed",
+     "keywordIpa": "bed",
+     "examples": ["big", "cab", "rabbit"],
+     "tip": "口型同 /p/,但声带振动,不送气爆破。",
+     "trap": "声带要振动;词尾 b 不要读成「bu」,也不能整个吞掉。"
+    },
+    {
+     "id": "t",
+     "symbol": "/t/",
+     "tag": "清辅音",
+     "keyword": "tea",
+     "keywordIpa": "tiː",
+     "examples": ["sit", "water", "ten"],
+     "tip": "舌尖抵上齿龈憋气,然后弹开送气爆破,声带不振动。",
+     "trap": "词尾不要读成「te」;美音 water 中 t 常浊化为闪音。"
+    },
+    {
+     "id": "d",
+     "symbol": "/d/",
+     "tag": "浊辅音",
+     "keyword": "dog",
+     "keywordIpa": "dɒg",
+     "examples": ["red", "today", "read"],
+     "tip": "舌位同 /t/,但声带振动,弹开爆破不送气。",
+     "trap": "声带要振动;词尾不要读成「de」。"
+    },
+    {
+     "id": "k",
+     "symbol": "/k/",
+     "tag": "清辅音",
+     "keyword": "cat",
+     "keywordIpa": "kæt",
+     "examples": ["book", "back", "key"],
+     "tip": "舌后部抵软腭憋气,突然打开送气爆破,声带不振动。",
+     "trap": "词首送气要足;词尾不要读成「ke」。"
+    },
+    {
+     "id": "g",
+     "symbol": "/g/",
+     "tag": "浊辅音",
+     "keyword": "go",
+     "keywordIpa": "gəʊ",
+     "examples": ["big", "egg", "green"],
+     "tip": "舌位同 /k/,但声带振动,爆破不送气。",
+     "trap": "声带要振动;词尾不要读成「ge」。"
+    },
+    {
+     "id": "f",
+     "symbol": "/f/",
+     "tag": "清辅音",
+     "keyword": "five",
+     "keywordIpa": "faɪv",
+     "examples": ["off", "life", "phone"],
+     "tip": "上齿轻咬下唇,气流从缝隙摩擦而出,声带不振动。",
+     "trap": "汉语「夫」是双唇音,英语 /f/ 是唇齿音,必须碰到牙齿;词尾不要读成「fu」。"
+    },
+    {
+     "id": "v",
+     "symbol": "/v/",
+     "tag": "浊辅音",
+     "keyword": "very",
+     "keywordIpa": "ˈveri",
+     "examples": ["love", "seven", "voice"],
+     "tip": "口型同 /f/,上齿轻咬下唇,气流摩擦,声带振动。",
+     "trap": "最易读成 /w/:very 不是 wery,必须上齿咬下唇并振动声带。"
+    },
+    {
+     "id": "s",
+     "symbol": "/s/",
+     "tag": "清辅音",
+     "keyword": "sun",
+     "keywordIpa": "sʌn",
+     "examples": ["bus", "six", "city"],
+     "tip": "舌尖接近上齿龈,留出窄缝,气流摩擦而出,声带不振动。",
+     "trap": "不要读成汉语「丝」;舌尖位置更高更靠前,气流更窄更急。"
+    },
+    {
+     "id": "z",
+     "symbol": "/z/",
+     "tag": "浊辅音",
+     "keyword": "zoo",
+     "keywordIpa": "zuː",
+     "examples": ["is", "rose", "beds"],
+     "tip": "舌位同 /s/,但声带振动。",
+     "trap": "词尾 -s 在浊音后读 /z/:beds 不是「beisi」,声带要振动。"
+    },
+    {
+     "id": "th-s",
+     "symbol": "/θ/",
+     "tag": "清辅音",
+     "keyword": "think",
+     "keywordIpa": "θɪŋk",
+     "examples": ["three", "month", "thank"],
+     "tip": "舌尖轻伸到上下齿之间,气流从缝隙挤出,声带不振动。",
+     "trap": "常被读成 /s/:think 不是 sink,舌尖必须伸到齿间。"
+    },
+    {
+     "id": "th-z",
+     "symbol": "/ð/",
+     "tag": "浊辅音",
+     "keyword": "this",
+     "keywordIpa": "ðɪs",
+     "examples": ["the", "mother", "with"],
+     "tip": "舌位同 /θ/,舌尖伸到齿间,声带振动。",
+     "trap": "常被读成 /z/ 或 /d/:the 的舌尖要伸到齿间并振动声带。"
+    },
+    {
+     "id": "sh",
+     "symbol": "/ʃ/",
+     "tag": "清辅音",
+     "keyword": "she",
+     "keywordIpa": "ʃiː",
+     "examples": ["fish", "sure", "station"],
+     "tip": "双唇略向前突,舌前部抬向硬腭,气流摩擦而出,声带不振动。",
+     "trap": "不要读成汉语「西」;嘴唇要前突,像示意安静的「嘘」。"
+    },
+    {
+     "id": "zh",
+     "symbol": "/ʒ/",
+     "tag": "浊辅音",
+     "keyword": "usually",
+     "keywordIpa": "ˈjuːʒuəli",
+     "examples": ["vision", "measure", "garage"],
+     "tip": "舌位同 /ʃ/,双唇前突,声带振动。",
+     "trap": "只出现在少数词中;usually 读错最多,声带一定要振动。"
+    },
+    {
+     "id": "ch",
+     "symbol": "/tʃ/",
+     "tag": "清辅音",
+     "keyword": "china",
+     "keywordIpa": "ˈtʃaɪnə",
+     "examples": ["teach", "check", "picture"],
+     "tip": "舌尖抵上齿龈憋气,再摩擦释放,先爆破后摩擦,声带不振动。",
+     "trap": "与 /ʃ/ 的区别在于先有一个憋气爆破过程;不要读成汉语「七」。"
+    },
+    {
+     "id": "dj",
+     "symbol": "/dʒ/",
+     "tag": "浊辅音",
+     "keyword": "job",
+     "keywordIpa": "dʒɒb",
+     "examples": ["page", "jump", "bridge"],
+     "tip": "舌位同 /tʃ/,先爆破后摩擦,声带振动。",
+     "trap": "与 /tʃ/ 只差清浊;page 词尾不要读成「piji」。"
+    },
+    {
+     "id": "tr",
+     "symbol": "/tr/",
+     "tag": "清辅音",
+     "keyword": "tree",
+     "keywordIpa": "triː",
+     "examples": ["try", "train", "country"],
+     "tip": "舌尖卷起抵硬腭前部,先 /t/ 爆破再滑向 /r/,声带不振动。",
+     "trap": "不要读成汉语「戳」或 /tʃ/;卷舌动作要到位。"
+    },
+    {
+     "id": "dr",
+     "symbol": "/dr/",
+     "tag": "浊辅音",
+     "keyword": "dream",
+     "keywordIpa": "driːm",
+     "examples": ["drive", "dry", "hundred"],
+     "tip": "舌位同 /tr/,爆破后滑向 /r/,声带振动。",
+     "trap": "不要读成汉语「朱」;与 /dʒ/ 区分,注意卷舌。"
+    },
+    {
+     "id": "ts",
+     "symbol": "/ts/",
+     "tag": "清辅音",
+     "keyword": "cats",
+     "keywordIpa": "kæts",
+     "examples": ["seats", "students", "its"],
+     "tip": "舌尖抵上齿龈先发 /t/,紧接着发 /s/,声带不振动。",
+     "trap": "是复数词尾的实际读音,后自加元音读成「ci」是典型错误。"
+    },
+    {
+     "id": "dz",
+     "symbol": "/dz/",
+     "tag": "浊辅音",
+     "keyword": "beds",
+     "keywordIpa": "bedz",
+     "examples": ["words", "needs", "hands"],
+     "tip": "舌位同 /ts/,先 /d/ 后 /z/,声带振动。",
+     "trap": "浊音后的复数词尾读 /dz/,不要读成「zi」。"
+    }
+   ]
+  },
+  {
+   "id": "consonant-other",
+   "name": "其他辅音",
+   "desc": "鼻音、似元音与声门摩擦音等 8 个不成对的辅音。",
+   "phonemes": [
+    {
+     "id": "m",
+     "symbol": "/m/",
+     "tag": "鼻音",
+     "keyword": "man",
+     "keywordIpa": "mæn",
+     "examples": ["name", "some", "moon"],
+     "tip": "双唇闭拢,软腭下垂,气流从鼻腔泄出,声带振动。",
+     "trap": "词尾 m 双唇要闭到位再从鼻子出气,不要读成「mu」。"
+    },
+    {
+     "id": "n",
+     "symbol": "/n/",
+     "tag": "鼻音",
+     "keyword": "no",
+     "keywordIpa": "nəʊ",
+     "examples": ["ten", "sun", "know"],
+     "tip": "舌尖抵上齿龈,气流从鼻腔泄出,声带振动。",
+     "trap": "词尾 n 舌尖要抵上齿龈;注意与后鼻音 /ŋ/ 区分(sin 与 sing)。"
+    },
+    {
+     "id": "ng",
+     "symbol": "/ŋ/",
+     "tag": "鼻音",
+     "keyword": "sing",
+     "keywordIpa": "sɪŋ",
+     "examples": ["long", "thank", "running"],
+     "tip": "口不闭,舌后部抵软腭,气流从鼻腔泄出,声带振动。",
+     "trap": "汉语没有词尾 /ŋ/ 独立成音;sing 不要读成 sin,更不要读成「星」。"
+    },
+    {
+     "id": "h",
+     "symbol": "/h/",
+     "tag": "摩擦音",
+     "keyword": "hat",
+     "keywordIpa": "hæt",
+     "examples": ["home", "behind", "hand"],
+     "tip": "气流从声门轻微摩擦泄出,口型随后面的元音自然变化。",
+     "trap": "比汉语「喝」轻得多,几乎只是一口呼气;不要读成重喉音。"
+    },
+    {
+     "id": "l",
+     "symbol": "/l/",
+     "tag": "舌侧音",
+     "keyword": "look",
+     "keywordIpa": "lʊk",
+     "examples": ["left", "feel", "silly"],
+     "tip": "舌尖抵上齿龈,气流从舌两侧泄出,声带振动。",
+     "trap": "词首 l 清晰(light),词尾 l 含糊(feel,舌后部同时抬起);词尾不要读成「lu」也不要吞掉。"
+    },
+    {
+     "id": "r",
+     "symbol": "/r/",
+     "tag": "卷舌音",
+     "keyword": "red",
+     "keywordIpa": "red",
+     "examples": ["right", "very", "around"],
+     "tip": "舌尖卷起接近硬腭但不接触,双唇略突出,声带振动。",
+     "trap": "不要读成汉语「日」;舌尖不能碰到任何部位;美音元音后的 r 也要卷舌。"
+    },
+    {
+     "id": "w",
+     "symbol": "/w/",
+     "tag": "半元音",
+     "keyword": "we",
+     "keywordIpa": "wiː",
+     "examples": ["water", "quick", "away"],
+     "tip": "双唇收圆收小,迅速滑向后面的元音,声带振动。",
+     "trap": "与 /v/ 区分:w 不咬唇;what 不是「vhat」。"
+    },
+    {
+     "id": "j",
+     "symbol": "/j/",
+     "tag": "半元音",
+     "keyword": "yes",
+     "keywordIpa": "jes",
+     "examples": ["you", "year", "use"],
+     "tip": "舌前部抬向硬腭,迅速滑向后面的元音,声带振动。",
+     "trap": "与 /dʒ/ 区分:yes 开头是 /j/ 不是「杰」;use 读 /juːs/。"
+    }
+   ]
+  }
+ ]
+}

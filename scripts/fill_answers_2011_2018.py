@@ -9,6 +9,8 @@ import os
 import re
 import sys
 
+from pathsafe import safe_join
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -80,7 +82,7 @@ def apply(year, mapping, text):
     }[year]
     filled = skipped = 0
     for fn, nos in files.items():
-        p = os.path.join(OUT, str(year), fn + ".json")
+        p = safe_join(OUT, year, fn + ".json")
         a = json.load(open(p, encoding="utf-8"))
         for qi, no in enumerate(nos):
             q = a["questions"][qi]

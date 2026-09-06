@@ -5,9 +5,11 @@ import os
 import sys
 import time
 
+from pathsafe import safe_join
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO = os.path.join(ROOT, "public", "content", "audio")
-MANIFEST = os.path.join(AUDIO, "index.json")
+MANIFEST = safe_join(AUDIO, "index.json")
 
 
 def update_audio_manifest():

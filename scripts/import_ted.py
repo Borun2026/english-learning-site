@@ -16,7 +16,8 @@ import re
 import sys
 import time
 import urllib.parse
-import urllib.request
+
+from pathsafe import safe_join, safe_urlopen
 
 try:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -40,21 +41,21 @@ SOURCE = "shizhengLi/Learning-English-With-TED 中文标注笔记(仅供本地�
 
 
 def http_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "english-learning-site-import"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with safe_urlopen(url, allowed_hosts={"api.github.com"}, timeout=60,
+                      headers={"User-Agent": "english-learning-site-import"}) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
 def download(path, retries=3):
-    dest = os.path.join(RAW, path.replace("/", os.sep))
+    dest = safe_join(RAW, path.replace("/", os.sep))
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     if os.path.exists(dest) and os.path.getsize(dest) > 100:
         return dest
     url = RAW_BASE + urllib.parse.quote(path)
     for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "english-learning-site-import"})
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with safe_urlopen(url, allowed_hosts={"raw.githubusercontent.com"}, timeout=90,
+                              headers={"User-Agent": "english-learning-site-import"}) as resp:
                 data = resp.read()
             with open(dest, "wb") as f:
                 f.write(data)
@@ -164,7 +165,7 @@ def main():
                 "sections": sections,
                 "paragraphs": [p for s in sections for p in s["paragraphs"]],
             }
-            with open(os.path.join(OUT, lid + ".json"), "w", encoding="utf-8") as f:
+            with open(safe_join(OUT, lid + ".json"), "w", encoding="utf-8") as f:
                 json.dump(lesson, f, ensure_ascii=False, indent=1)
                 f.write("\n")
             items.append({"id": lid, "group": gname, "title": title, "source": SOURCE, "wordCount": lesson["wordCount"]})
@@ -173,7 +174,7 @@ def main():
 
     index = {"version": 1, "type": "ted-lessons", "source": SOURCE, "groups": groups,
              "items": [it for g in groups for it in g["items"]]}
-    with open(os.path.join(OUT, "ted-index.json"), "w", encoding="utf-8") as f:
+    with open(safe_join(OUT, "ted-index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
         f.write("\n")
     print(f"\n完成: {n} 篇 → public/content/intensive/ted/ 与 ted-index.json")

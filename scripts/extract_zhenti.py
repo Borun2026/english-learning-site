@@ -11,6 +11,8 @@ import os
 import re
 import sys
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -187,7 +189,7 @@ def extract_year(year, text):
         cloze_passage = cloze_block
     cloze_passage = re.sub(r"Directions:.*?\(10 points\)", "", cloze_passage, flags=re.S).strip()
     cloze_passage = convert_spaced_blanks(cloze_passage)
-    with open(os.path.join(RAW_DIR, str(year), "cloze.txt"), "w", encoding="utf-8") as f:
+    with open(safe_join(RAW_DIR, year, "cloze.txt"), "w", encoding="utf-8") as f:
         f.write(cloze_passage + "\n\n== QUESTIONS ==\n")
         for q in cloze_qs:
             f.write(f"{q['no']}. {q['q']}\n" + "\n".join(f"[{chr(65+i)}] {q['options'][i]}" for i in range(4)) + "\n")
@@ -211,7 +213,7 @@ def extract_year(year, text):
     for n in range(1, 5):
         no_start = 21 + (n - 1) * 5
         qs = [q for q in all_qs if no_start <= q["no"] < no_start + 5]
-        with open(os.path.join(RAW_DIR, str(year), f"reading-{n}.txt"), "w", encoding="utf-8") as f:
+        with open(safe_join(RAW_DIR, year, f"reading-{n}.txt"), "w", encoding="utf-8") as f:
             f.write(texts.get(n, "(未提取到正文)") + "\n\n== QUESTIONS ==\n")
             for q in qs:
                 f.write(f"{q['no']}. {q['q']}\n" + "\n".join(f"[{chr(65+i)}] {q['options'][i]}" for i in range(4)) + "\n")
@@ -232,7 +234,7 @@ def extract_answers(year):
         if not text.strip():
             print(f"  answers: {year} PDF 无文本(扫描版)")
             return ""
-        out = os.path.join(RAW_DIR, str(year), "answers_raw.txt")
+        out = safe_join(RAW_DIR, year, "answers_raw.txt")
         with open(out, "w", encoding="utf-8") as f:
             f.write(text)
         print(f"  answers: {year} OK chars={len(text)}")
@@ -284,7 +286,7 @@ def main():
                 text = clean_text(pdf_extract(fn))
                 print(f"{year} PDF chars={len(text)}")
                 os.makedirs(os.path.join(RAW_DIR, str(year)), exist_ok=True)
-                with open(os.path.join(RAW_DIR, str(year), "raw_full.txt"), "w", encoding="utf-8") as f:
+                with open(safe_join(RAW_DIR, year, "raw_full.txt"), "w", encoding="utf-8") as f:
                     f.write(text)
                 extract_year(year, text)
             except Exception as e:

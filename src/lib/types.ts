@@ -608,6 +608,8 @@ export interface WritingErrorItem {
   wrong: string
   right: string
   note: string
+  /** 中文讲解(与英文 note 对照;note 本身已是中文的条目不设此字段) */
+  noteCn?: string
 }
 
 export interface WritingPatternsFile {
@@ -629,6 +631,41 @@ export interface WritingErrorsFile {
   type: string
   source: string
   errors: WritingErrorItem[]
+}
+
+/* ---------------- 音标学习 (public/content/phonetics/phonemes.json) ---------------- */
+
+export interface Phoneme {
+  id: string
+  /** IPA 符号,如 /iː/ */
+  symbol: string
+  /** 卡片小标签:清辅音/浊辅音/鼻音/半元音等 */
+  tag?: string
+  /** 关键示范词(点击卡片发音时朗读它) */
+  keyword: string
+  /** 示范词的 IPA 标注(不含斜杠) */
+  keywordIpa: string
+  /** 更多例词(点击可发音) */
+  examples: string[]
+  /** 口型/舌位发音要领(中文) */
+  tip: string
+  /** 中国学习者易错提示(中文,可选) */
+  trap?: string
+}
+
+export interface PhonemeGroup {
+  id: string
+  name: string
+  /** 组说明 */
+  desc?: string
+  phonemes: Phoneme[]
+}
+
+export interface PhonemesFile {
+  version: number
+  type: string
+  source: string
+  groups: PhonemeGroup[]
 }
 
 /** AI 写作批改:grammar/lexical/coherence 三项反馈 + 雅思估分 + 打磨版 */

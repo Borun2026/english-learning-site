@@ -5,10 +5,12 @@ import json
 import os
 import sys
 
+from pathsafe import safe_join
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 SITE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(SITE_ROOT, "public", "content", "zhenti", "2020")
+OUT = safe_join(SITE_ROOT, "public", "content", "zhenti", "2020")
 
 CLOZE_ANS = ["C", "A", "B", "D", "A", "B", "D", "A", "D", "C",
              "C", "A", "B", "D", "C", "B", "A", "B", "C", "D"]
@@ -66,7 +68,7 @@ READING_NOTE = [
 
 def main():
     # 完形
-    p = os.path.join(OUT, "cloze.json")
+    p = safe_join(OUT, "cloze.json")
     a = json.load(open(p, encoding="utf-8"))
     for i, q in enumerate(a["questions"]):
         q["answer"] = ord(CLOZE_ANS[i]) - ord("A")
@@ -76,7 +78,7 @@ def main():
 
     # 阅读 1-4
     for n in range(1, 5):
-        p = os.path.join(OUT, f"reading-{n}.json")
+        p = safe_join(OUT, f"reading-{n}.json")
         a = json.load(open(p, encoding="utf-8"))
         for i, q in enumerate(a["questions"]):
             q["answer"] = ord(READING_ANS[n - 1][i]) - ord("A")

@@ -17,7 +17,8 @@ import os
 import re
 import sys
 import time
-import urllib.request
+
+from pathsafe import safe_join, safe_urlopen
 
 try:
     sys.stdout.reconfigure(encoding="utf-8")
@@ -41,14 +42,14 @@ SRC_TYPO = "typogrammar.com 免费 PDF(仅供本地个人学习)"
 def ensure_pdfs():
     os.makedirs(RAW, exist_ok=True)
     for name, url in PDFS.items():
-        dest = os.path.join(RAW, name)
+        dest = safe_join(RAW, name)
         if os.path.exists(dest) and os.path.getsize(dest) > 100_000:
             continue
         print("下载", name)
         for attempt in range(3):
             try:
-                req = urllib.request.Request(url, headers={"User-Agent": "english-learning-site-import"})
-                with urllib.request.urlopen(req, timeout=180) as resp:
+                with safe_urlopen(url, allowed_hosts={"typogrammar.com"}, timeout=180,
+                                  headers={"User-Agent": "english-learning-site-import"}) as resp:
                     data = resp.read()
                 with open(dest, "wb") as f:
                     f.write(data)
@@ -399,7 +400,7 @@ def main():
                         "source": f"P2-5 种子库 + {SRC_TYPO}(语法错误手册)+ grammar-reference 常见错误", "errors": ne_},
     }
     for name, data in outs.items():
-        with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
+        with open(safe_join(OUT, name), "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
             f.write("\n")
         print("写入", name)

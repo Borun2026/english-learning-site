@@ -24,6 +24,7 @@ const VocabGames = lazy(() => import('./pages/VocabGames'))
 const Practice = lazy(() => import('./pages/Practice'))
 const Placement = lazy(() => import('./pages/Placement'))
 const Achievements = lazy(() => import('./pages/Achievements'))
+const Phonetics = lazy(() => import('./pages/Phonetics'))
 
 const router = createBrowserRouter([
   {
@@ -41,6 +42,7 @@ const router = createBrowserRouter([
       { path: 'vocab-games', element: <VocabGames /> },
       { path: 'practice', element: <Practice /> },
       { path: 'placement', element: <Placement /> },
+      { path: 'phonetics', element: <Phonetics /> },
       { path: 'achievements', element: <Achievements /> },
       { path: 'zhenti', element: <ZhentiList /> },
       { path: 'zhenti/:id', element: <ZhentiReader /> },

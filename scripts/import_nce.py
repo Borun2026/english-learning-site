@@ -9,6 +9,8 @@ import os
 import re
 import sys
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding='utf-8')
 except Exception:
@@ -104,7 +106,7 @@ def main():
         book_dir = os.path.join(OUT, book_id)
         os.makedirs(book_dir, exist_ok=True)
         for l in lessons:
-            dest = os.path.join(book_dir, l["id"].split("-", 1)[1] + ".json")
+            dest = safe_join(book_dir, l["id"].split("-", 1)[1] + ".json")
             with open(dest, "w", encoding="utf-8") as f:
                 json.dump(l, f, ensure_ascii=False, indent=1)
         index_books.append({
@@ -117,7 +119,7 @@ def main():
         print(f"{book_id}: {len(lessons)} lessons")
 
     index = {"version": 1, "type": "nce-notes", "source": "protogenesis/New-Concept-English(仅供本地个人学习)", "books": index_books}
-    with open(os.path.join(OUT, "index.json"), "w", encoding="utf-8") as f:
+    with open(safe_join(OUT, "index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
     print(f"index.json: {total} lessons total")
 

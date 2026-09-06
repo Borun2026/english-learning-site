@@ -4,6 +4,8 @@ import json
 import os
 import sys
 
+from pathsafe import safe_join
+
 sys.stdout.reconfigure(encoding="utf-8")
 
 SITE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -28,7 +30,7 @@ FIXES = [
 
 def main():
     for year, fn, qi, letter, analysis in FIXES:
-        p = os.path.join(BASE, str(year), fn + ".json")
+        p = safe_join(BASE, year, fn + ".json")
         a = json.load(open(p, encoding="utf-8"))
         q = a["questions"][qi - 1]
         q["answer"] = ord(letter) - ord("A")

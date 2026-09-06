@@ -7,7 +7,8 @@
 import os
 import sys
 import time
-import urllib.request
+
+from pathsafe import safe_join, safe_urlopen
 
 try:
     sys.stdout.reconfigure(encoding='utf-8')
@@ -67,12 +68,16 @@ SOURCES = {
 
 
 def download(url, rel, retries=3):
-    dest = os.path.join(OUT, rel)
+    dest = safe_join(OUT, rel)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "english-learning-site-fetch"})
-            with urllib.request.urlopen(req, timeout=90) as resp:
+            with safe_urlopen(
+                url,
+                allowed_hosts={"raw.githubusercontent.com"},
+                timeout=90,
+                headers={"User-Agent": "english-learning-site-fetch"},
+            ) as resp:
                 data = resp.read()
             with open(dest, "wb") as f:
                 f.write(data)
@@ -99,7 +104,7 @@ def main():
             else:
                 fail += 1
     print(f"\ndone: {ok} ok, {fail} fail")
-    with open(os.path.join(OUT, "README.txt"), "w", encoding="utf-8") as f:
+    with open(safe_join(OUT, "README.txt"), "w", encoding="utf-8") as f:
         f.write("外部学习资料原始素材(仅供本地个人学习使用,请勿公开发布)\n来源见 docs/ENRICHMENT_PLAN.md 第 1 节。\n")
     sys.exit(1 if fail else 0)
 

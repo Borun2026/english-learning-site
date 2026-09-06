@@ -152,7 +152,8 @@ export default function Writing() {
               <span className="tag">{ERROR_TYPE_LABEL[e.type]}</span>
               <div className="writing-error-line">❌ {e.wrong}</div>
               <div className="writing-error-line ok">✅ {e.right}</div>
-              <div className="dim">💡 {e.note}</div>
+              <div className="dim">💡 {e.noteCn || e.note}</div>
+              {e.noteCn && <div className="writing-note-en">{e.note}</div>}
             </div>
           ))}
         </section>

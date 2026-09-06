@@ -10,6 +10,8 @@ import os
 import sys
 import wave
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -18,7 +20,7 @@ except Exception:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "public", "content")
 AUDIO = os.path.join(CONTENT, "audio")
-MANIFEST = os.path.join(AUDIO, "index.json")
+MANIFEST = safe_join(AUDIO, "index.json")
 
 
 def load_manifest():
@@ -114,7 +116,7 @@ def main():
         for fn in sorted(os.listdir(wb)):
             if not fn.endswith(".json") or fn == "meta.json":
                 continue
-            with open(os.path.join(wb, fn), encoding="utf-8") as f:
+            with open(safe_join(wb, fn), encoding="utf-8") as f:
                 bank.extend(json.load(f))
         bank.sort(key=lambda e: e.get("order", 99999))
         # 课内新词优先,再补词库前 800 个高频词

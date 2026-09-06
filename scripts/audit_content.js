@@ -371,7 +371,8 @@ const nceIdx = readJson(path.join(CONTENT, 'intensive', 'nce', 'index.json'))
   let nceChars = 0
   for (const b of nceIdx.books) {
     for (const l of b.lessons) {
-      const fp = path.join(CONTENT, 'intensive', 'nce', b.id, `${l.id.replace(`${b.id}-`, '')}.json`)
+      const fp = path.resolve(CONTENT, 'intensive', 'nce', b.id, `${l.id.replace(`${b.id}-`, '')}.json`)
+      if (!fp.startsWith(path.resolve(CONTENT) + path.sep)) continue
       if (!fs.existsSync(fp)) { nceMissing++; continue }
       nceChars += fs.readFileSync(fp, 'utf8').length
     }

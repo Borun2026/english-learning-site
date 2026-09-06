@@ -11,6 +11,8 @@ import sys
 import time
 import wave
 
+from pathsafe import safe_join
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -19,7 +21,7 @@ except Exception:
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "public", "content")
 AUDIO = os.path.join(CONTENT, "audio")
-MANIFEST = os.path.join(AUDIO, "index.json")
+MANIFEST = safe_join(AUDIO, "index.json")
 FORCE = "--no-force" not in sys.argv
 
 
